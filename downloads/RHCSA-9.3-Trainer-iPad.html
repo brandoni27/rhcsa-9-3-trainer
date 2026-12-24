@@ -1,0 +1,4565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="RHCSA 9.3" />
+  <meta name="theme-color" content="#0b0f14" />
+  <link rel="apple-touch-icon" href="data:image/png;base64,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" />
+  <title>RHCSA 9.3 Trainer — iPad Edition</title>
+  <style>
+:root {
+  --bg: #0b0f14;
+  --surface: #131922;
+  --surface-2: #1b2330;
+  --surface-3: #242f40;
+  --border: #2a3647;
+  --text: #f1f5f9;
+  --text-muted: #94a3b8;
+  --text-dim: #64748b;
+  --accent: #ee0000;
+  --accent-soft: rgba(238, 0, 0, 0.16);
+  --accent-glow: rgba(238, 0, 0, 0.35);
+  --green: #22c55e;
+  --green-soft: rgba(34, 197, 94, 0.16);
+  --amber: #f59e0b;
+  --amber-soft: rgba(245, 158, 11, 0.16);
+  --blue: #38bdf8;
+  --blue-soft: rgba(56, 189, 248, 0.15);
+  --purple: #a78bfa;
+  --purple-soft: rgba(167, 139, 250, 0.16);
+  --red: #ef4444;
+  --red-soft: rgba(239, 68, 68, 0.16);
+  --radius: 14px;
+  --radius-sm: 10px;
+  --mono: "Roboto Mono", "Droid Sans Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --sans: Roboto, -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  --nav-h: 66px;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.45;
+  overscroll-behavior-y: contain;
+  min-height: 100%;
+}
+
+body {
+  padding-bottom: calc(var(--nav-h) + 18px);
+}
+
+/* Header */
+.app-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(11, 15, 20, 0.94);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand-badge {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #ee0000 0%, #a30000 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--mono);
+  font-weight: 800;
+  font-size: 14px;
+  color: #fff;
+  box-shadow: 0 3px 12px var(--accent-glow);
+  flex-shrink: 0;
+}
+
+.brand-title {
+  font-weight: 700;
+  font-size: 16px;
+  letter-spacing: -0.01em;
+}
+
+.brand-sub {
+  font-size: 11px;
+  color: var(--text-muted);
+  display: block;
+}
+
+.streak-pill {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 5px 11px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--amber);
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+}
+
+/* Main Container */
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 14px 14px 24px;
+}
+
+.screen {
+  display: none;
+}
+
+.screen.active {
+  display: block;
+  animation: fadeIn 0.16s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Cards */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 15px;
+  margin-bottom: 12px;
+}
+
+.card-hero {
+  background: linear-gradient(145deg, #171e2b 0%, #121721 65%, rgba(238, 0, 0, 0.11) 100%);
+  border: 1px solid rgba(238, 0, 0, 0.35);
+}
+
+.hero-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.score-big {
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.score-big span {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.hero-tag {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: #ff6b6b;
+  border: 1px solid rgba(238, 0, 0, 0.35);
+}
+
+.progress-track {
+  height: 8px;
+  background: var(--surface-3);
+  border-radius: 999px;
+  overflow: hidden;
+  position: relative;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--accent) 0%, var(--amber) 55%, var(--green) 100%);
+  transition: width 0.3s ease;
+}
+
+.hero-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-top: 7px;
+}
+
+/* Weak Points Toggle Panel */
+.toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.toggle-title {
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.toggle-desc {
+  font-size: 12.5px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+/* Native-feeling Switch */
+.switch {
+  position: relative;
+  width: 52px;
+  height: 30px;
+  flex-shrink: 0;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  inset: 0;
+  background: var(--surface-3);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.slider::before {
+  content: "";
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  left: 3px;
+  top: 3px;
+  background: #fff;
+  border-radius: 50%;
+  transition: 0.2s;
+}
+
+.switch input:checked + .slider {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.switch input:checked + .slider::before {
+  transform: translateX(22px);
+}
+
+/* Filter Chips */
+.section-label {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  margin: 12px 0 8px;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  border-radius: 999px;
+  padding: 8px 13px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.15s;
+  user-select: none;
+}
+
+.chip.active {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+.chip-sm {
+  padding: 6px 11px;
+  font-size: 12px;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 18px;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  font-family: var(--sans);
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.08s ease, background 0.15s ease, opacity 0.15s ease;
+  user-select: none;
+}
+
+.btn:active {
+  transform: scale(0.985);
+}
+
+.btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #ee0000 0%, #c40000 100%);
+  color: #fff;
+  box-shadow: 0 4px 14px var(--accent-glow);
+}
+
+.btn-secondary {
+  background: var(--surface-2);
+  border-color: var(--border);
+  color: var(--text);
+}
+
+.btn-success {
+  background: var(--green);
+  color: #052e16;
+}
+
+.btn-ghost {
+  background: transparent;
+  border-color: var(--border);
+  color: var(--text-muted);
+  min-height: 40px;
+  padding: 8px 12px;
+  font-size: 13px;
+  width: auto;
+}
+
+.btn-row {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.btn-row > .btn {
+  flex: 1;
+}
+
+/* Domain Cards */
+.domain-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.domain-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 12px 13px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.domain-card:active {
+  background: var(--surface-2);
+}
+
+.domain-card.weak-highlight {
+  border-left: 3px solid var(--accent);
+}
+
+.domain-card.selected {
+  border-color: var(--blue);
+  background: rgba(56, 189, 248, 0.07);
+}
+
+.domain-icon {
+  font-size: 22px;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: var(--surface-2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.domain-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.domain-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.domain-name {
+  font-weight: 700;
+  font-size: 14px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.domain-sub {
+  font-size: 11.5px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.score-pill {
+  font-size: 11px;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+
+.pill-critical { background: var(--red-soft); color: #f87171; border: 1px solid rgba(239, 68, 68, 0.35); }
+.pill-high { background: var(--amber-soft); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.35); }
+.pill-medium { background: var(--blue-soft); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.35); }
+.pill-mastered { background: var(--green-soft); color: #4ade80; border: 1px solid rgba(34, 197, 94, 0.35); }
+
+.mini-bar {
+  height: 5px;
+  background: var(--surface-3);
+  border-radius: 999px;
+  margin-top: 7px;
+  overflow: hidden;
+}
+
+.mini-bar-fill {
+  height: 100%;
+  background: var(--green);
+  border-radius: 999px;
+  transition: width 0.25s ease;
+}
+
+/* Quiz Screen */
+.quiz-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.quiz-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.q-badge {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+}
+
+.q-badge.type-mcq { color: var(--blue); border-color: rgba(56, 189, 248, 0.4); background: var(--blue-soft); }
+.q-badge.type-dnd { color: var(--purple); border-color: rgba(167, 139, 250, 0.4); background: var(--purple-soft); }
+.q-badge.type-fib { color: var(--amber); border-color: rgba(245, 158, 11, 0.4); background: var(--amber-soft); }
+
+.q-prompt {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  margin-bottom: 14px;
+}
+
+/* MCQ Options */
+.mcq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.mcq-opt {
+  background: var(--surface-2);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 13px 13px;
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  cursor: pointer;
+  text-align: left;
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 14.5px;
+  line-height: 1.4;
+  transition: 0.14s;
+  width: 100%;
+}
+
+.mcq-opt.selected {
+  border-color: var(--blue);
+  background: rgba(56, 189, 248, 0.12);
+}
+
+.mcq-opt.correct {
+  border-color: var(--green);
+  background: var(--green-soft);
+}
+
+.mcq-opt.wrong {
+  border-color: var(--red);
+  background: var(--red-soft);
+}
+
+.mcq-letter {
+  width: 26px;
+  height: 26px;
+  border-radius: 7px;
+  background: var(--surface-3);
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 12.5px;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.mcq-opt.selected .mcq-letter { background: var(--blue); color: #082f49; }
+.mcq-opt.correct .mcq-letter { background: var(--green); color: #052e16; }
+.mcq-opt.wrong .mcq-letter { background: var(--red); color: #fff; }
+
+/* Drag & Drop — Step Ordering */
+.dnd-instructions {
+  font-size: 12.5px;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.order-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  position: relative;
+}
+
+.order-item {
+  background: var(--surface-2);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 11px 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  user-select: none;
+  transition: border-color 0.15s, background 0.15s, transform 0.12s;
+}
+
+.order-item.dragging-source {
+  opacity: 0.35;
+  border-style: dashed;
+  border-color: var(--purple);
+}
+
+.order-item.drop-target {
+  border-color: var(--purple);
+  background: var(--purple-soft);
+}
+
+.order-item.correct {
+  border-color: var(--green);
+  background: var(--green-soft);
+}
+
+.order-item.wrong {
+  border-color: var(--red);
+  background: var(--red-soft);
+}
+
+.drag-handle {
+  width: 34px;
+  height: 38px;
+  border-radius: 8px;
+  background: var(--surface-3);
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 17px;
+  cursor: grab;
+  touch-action: none;
+  flex-shrink: 0;
+}
+
+.order-num {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  background: rgba(167, 139, 250, 0.2);
+  color: var(--purple);
+  font-size: 12px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.order-text {
+  flex: 1;
+  font-size: 13.5px;
+  line-height: 1.38;
+  font-family: var(--mono);
+  word-break: break-word;
+}
+
+.order-arrows {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.arrow-btn {
+  width: 30px;
+  height: 24px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.arrow-btn:disabled {
+  opacity: 0.25;
+}
+
+/* Drag & Drop — Pair Matching */
+.match-bank {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 11px;
+  border-radius: var(--radius-sm);
+  background: #0a0e14;
+  border: 1px dashed var(--border);
+  min-height: 56px;
+  margin-bottom: 12px;
+}
+
+.match-chip {
+  background: var(--surface-2);
+  border: 1.5px solid var(--purple);
+  color: #f8fafc;
+  font-family: var(--mono);
+  font-size: 12.5px;
+  font-weight: 600;
+  padding: 8px 11px;
+  border-radius: 8px;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  transition: transform 0.1s, background 0.12s;
+}
+
+.match-chip.selected-chip {
+  background: var(--purple);
+  color: #1e1038;
+  box-shadow: 0 0 0 3px rgba(167, 139, 250, 0.35);
+}
+
+.match-chip.in-slot {
+  border-color: var(--blue);
+  background: rgba(56, 189, 248, 0.18);
+  color: #e0f2fe;
+}
+
+.match-slots {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.match-row {
+  background: var(--surface-2);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px 11px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.match-row.drop-target {
+  border-color: var(--purple);
+  background: var(--purple-soft);
+}
+
+.match-row.correct {
+  border-color: var(--green);
+  background: var(--green-soft);
+}
+
+.match-row.wrong {
+  border-color: var(--red);
+  background: var(--red-soft);
+}
+
+.match-desc {
+  font-size: 13.5px;
+  color: var(--text);
+}
+
+.match-dropzone {
+  min-height: 40px;
+  border-radius: 8px;
+  border: 1.5px dashed var(--border);
+  background: rgba(11, 15, 20, 0.65);
+  padding: 6px 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.match-placeholder {
+  font-size: 12px;
+  color: var(--text-dim);
+  font-style: italic;
+}
+
+/* Floating Drag Ghost */
+.drag-ghost {
+  position: fixed;
+  z-index: 9999;
+  pointer-events: none;
+  opacity: 0.94;
+  transform: scale(1.03);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.65);
+  border-color: var(--purple) !important;
+  background: #1f293b !important;
+}
+
+/* Fill in the Blank (Terminal UI) */
+.terminal-box {
+  background: #070a0f;
+  border: 1.5px solid #2b384b;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.terminal-bar {
+  background: #151c27;
+  padding: 7px 12px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border-bottom: 1px solid #222d3d;
+  font-family: var(--mono);
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+
+.term-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+
+.terminal-body {
+  padding: 14px 12px;
+  font-family: var(--mono);
+  font-size: 13.5px;
+  line-height: 2.1;
+  color: #e2e8f0;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.fib-input {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+  background: #1a2433;
+  border: 1.5px solid var(--amber);
+  border-radius: 6px;
+  padding: 4px 8px;
+  min-width: 94px;
+  max-width: 100%;
+  outline: none;
+  vertical-align: middle;
+  margin: 2px 2px;
+}
+
+.fib-input:focus {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.25);
+}
+
+.fib-input.correct {
+  border-color: var(--green);
+  background: rgba(34, 197, 94, 0.2);
+  color: #86efac;
+}
+
+.fib-input.wrong {
+  border-color: var(--red);
+  background: rgba(239, 68, 68, 0.2);
+  color: #fca5a5;
+}
+
+.symbol-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.sym-btn {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  color: var(--text);
+  font-family: var(--mono);
+  font-weight: 700;
+  font-size: 14px;
+  min-width: 38px;
+  height: 36px;
+  padding: 0 9px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.sym-btn:active {
+  background: var(--surface-3);
+}
+
+/* Hint & Feedback Boxes */
+.hint-box {
+  background: var(--amber-soft);
+  border: 1px solid rgba(245, 158, 11, 0.4);
+  border-radius: var(--radius-sm);
+  padding: 11px 13px;
+  font-size: 13.5px;
+  color: #fde68a;
+  margin-top: 10px;
+}
+
+.feedback-box {
+  border-radius: var(--radius-sm);
+  padding: 13px;
+  margin-top: 12px;
+  font-size: 14px;
+  line-height: 1.48;
+}
+
+.feedback-box.ok {
+  background: var(--green-soft);
+  border: 1px solid rgba(34, 197, 94, 0.45);
+}
+
+.feedback-box.bad {
+  background: var(--red-soft);
+  border: 1px solid rgba(239, 68, 68, 0.45);
+}
+
+.feedback-title {
+  font-weight: 800;
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.answer-reveal {
+  margin-top: 8px;
+  background: rgba(7, 10, 15, 0.72);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 9px 10px;
+  font-family: var(--mono);
+  font-size: 12.5px;
+  white-space: pre-wrap;
+  color: #bbf7d0;
+}
+
+/* Rhythms Tab */
+.rhythm-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px;
+  margin-bottom: 12px;
+}
+
+.rhythm-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.rhythm-title {
+  font-weight: 800;
+  font-size: 15.5px;
+}
+
+.rhythm-step {
+  margin-bottom: 9px;
+}
+
+.rhythm-step-label {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--blue);
+  margin-bottom: 4px;
+}
+
+.code-block {
+  background: #070a0f;
+  border: 1px solid #243041;
+  border-radius: 8px;
+  padding: 9px 10px;
+  font-family: var(--mono);
+  font-size: 12.2px;
+  line-height: 1.48;
+  color: #e2e8f0;
+  overflow-x: auto;
+  white-space: pre;
+  margin: 0;
+}
+
+.rescue-bar {
+  margin-top: 10px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: var(--amber-soft);
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  font-size: 12.5px;
+  color: #fde68a;
+  font-weight: 600;
+}
+
+/* Stats Grid */
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 9px;
+  margin-bottom: 12px;
+}
+
+.stat-tile {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 12px 10px;
+  text-align: center;
+}
+
+.stat-val {
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.stat-lbl {
+  font-size: 11.5px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+/* Bottom Navigation */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: var(--nav-h);
+  background: rgba(15, 20, 28, 0.97);
+  backdrop-filter: blur(12px);
+  border-top: 1px solid var(--border);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  z-index: 60;
+}
+
+.nav-item {
+  background: none;
+  border: none;
+  color: var(--text-dim);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.nav-item.active {
+  color: #fff;
+}
+
+.nav-item.active .nav-ico {
+  color: var(--accent);
+}
+
+.nav-ico {
+  font-size: 20px;
+  line-height: 1;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.timer-pill {
+  font-family: var(--mono);
+  font-size: 12.5px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  color: var(--amber);
+}
+
+
+/* ==================== iPadOS & Tablet Optimizations ==================== */
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: calc(var(--nav-h) + env(safe-area-inset-bottom) + 18px);
+}
+
+.drag-handle, .match-chip, .order-item, .chip, .btn, .mcq-opt {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.ipad-top-nav {
+  display: none;
+  gap: 6px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  padding: 4px;
+  border-radius: 12px;
+}
+
+.ipad-top-nav .top-tab {
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  font-family: var(--sans);
+  font-size: 13.5px;
+  font-weight: 700;
+  padding: 7px 14px;
+  border-radius: 9px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: background 0.15s, color 0.15s;
+}
+
+.ipad-top-nav .top-tab.active {
+  background: var(--accent);
+  color: #fff;
+}
+
+.kb-hint {
+  display: none;
+  font-size: 12px;
+  color: var(--text-dim);
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* iPad Portrait & Landscape Split Layouts */
+@media (min-width: 768px) {
+  body {
+    padding-bottom: calc(env(safe-area-inset-bottom) + 28px);
+    font-size: 16px;
+  }
+
+  .app-header {
+    padding: 12px 24px;
+  }
+
+  .ipad-top-nav {
+    display: flex;
+  }
+
+  .bottom-nav {
+    display: none;
+  }
+
+  .container {
+    max-width: 1120px;
+    padding: 20px 24px 36px;
+  }
+
+  /* Home 2-column dashboard */
+  .home-layout {
+    display: grid;
+    grid-template-columns: 380px 1fr;
+    gap: 20px;
+    align-items: start;
+  }
+
+  .home-left {
+    position: sticky;
+    top: 76px;
+  }
+
+  .domain-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 11px;
+  }
+
+  .domain-card {
+    height: 100%;
+    align-items: flex-start;
+  }
+
+  .domain-name {
+    white-space: normal;
+  }
+
+  /* Practice wide centered layout */
+  #screen-practice {
+    max-width: 860px;
+    margin: 0 auto;
+  }
+
+  .q-prompt {
+    font-size: 18px;
+  }
+
+  .mcq-opt {
+    font-size: 15.5px;
+    padding: 15px 16px;
+  }
+
+  /* Side-by-side Drag & Drop Match on iPad! */
+  .match-layout {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 14px;
+    align-items: start;
+  }
+
+  .match-bank {
+    flex-direction: column;
+    align-items: stretch;
+    margin-bottom: 0;
+    position: sticky;
+    top: 84px;
+  }
+
+  .match-chip {
+    text-align: left;
+    font-size: 13.5px;
+    padding: 10px 12px;
+  }
+
+  .kb-hint {
+    display: block;
+  }
+
+  /* Rhythms 2-column reference grid */
+  #rhythms-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    align-items: start;
+  }
+
+  .rhythm-card {
+    margin-bottom: 0;
+  }
+
+  /* Stats 2-column detail grid */
+  .stats-split {
+    display: grid;
+    grid-template-columns: 1fr 1.35fr;
+    gap: 16px;
+    align-items: start;
+  }
+}
+
+  </style>
+</head>
+<body>
+
+  <header class="app-header">
+    <div class="brand">
+      <div class="brand-badge">9.3</div>
+      <div>
+        <div class="brand-title">RHCSA 9.3 Trainer</div>
+        <span class="brand-sub">EX200 Retake Coach • iPad Edition • Offline</span>
+      </div>
+    </div>
+
+    <nav class="ipad-top-nav" aria-label="iPad Navigation">
+      <button type="button" class="top-tab active" data-tab="home">🏠 Home</button>
+      <button type="button" class="top-tab" data-tab="practice">⚡ Practice</button>
+      <button type="button" class="top-tab" data-tab="rhythms">🧭 Rhythms</button>
+      <button type="button" class="top-tab" data-tab="stats">📊 Stats</button>
+    </nav>
+
+    <div class="streak-pill" id="header-streak">🔥 0 streak</div>
+  </header>
+
+  <main class="container">
+    <!-- ==================== HOME SCREEN ==================== -->
+    <section id="screen-home" class="screen active">
+      <div class="home-layout">
+        <div class="home-left">
+          <div class="card card-hero">
+            <div class="hero-top">
+              <div>
+                <div style="font-size:12px;color:var(--text-muted);font-weight:700;text-transform:uppercase;letter-spacing:.05em;">Projected Exam Readiness</div>
+                <div class="score-big" id="hero-projected">195 <span>/ 300 (Pass: 210)</span></div>
+              </div>
+              <div class="hero-tag" id="hero-gap-badge">+15 to pass</div>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" id="hero-progress-bar" style="width: 65%;"></div>
+            </div>
+            <div class="hero-meta">
+              <span id="hero-mastered-count">0 / 111 questions mastered</span>
+              <span id="hero-accuracy">Accuracy: —</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="toggle-row">
+              <div>
+                <div class="toggle-title">🎯 Focus on My Weak Points</div>
+                <div class="toggle-desc" id="weak-toggle-desc">Optional — currently practicing weak domains from your 195 score report.</div>
+              </div>
+              <label class="switch" aria-label="Toggle Weak Points Focus">
+                <input type="checkbox" id="toggle-weak-focus" checked />
+                <span class="slider"></span>
+              </label>
+            </div>
+
+            <div id="weak-scope-wrap" style="margin-top:11px;">
+              <div class="chips" id="weak-scope-chips">
+                <button type="button" class="chip chip-sm active" data-scope="critical50">Weak ≤ 50% (5 domains)</button>
+                <button type="button" class="chip chip-sm" data-scope="under85">Needs Work &lt; 85% (7 domains)</button>
+                <button type="button" class="chip chip-sm" data-scope="missed">Missed Questions Only</button>
+              </div>
+            </div>
+
+            <div class="section-label">Question Types</div>
+            <div class="chips" id="type-filter-chips">
+              <button type="button" class="chip active" data-qtype="all">All Types</button>
+              <button type="button" class="chip" data-qtype="mcq">Multiple Choice</button>
+              <button type="button" class="chip" data-qtype="dnd">Drag &amp; Drop</button>
+              <button type="button" class="chip" data-qtype="fib">Fill in Blank</button>
+            </div>
+
+            <div class="section-label">Session Length &amp; Timer</div>
+            <div class="chips" id="length-chips" style="align-items:center;">
+              <button type="button" class="chip chip-sm" data-len="5">5 Quick</button>
+              <button type="button" class="chip chip-sm active" data-len="10">10 Standard</button>
+              <button type="button" class="chip chip-sm" data-len="20">20 Deep</button>
+              <button type="button" class="chip chip-sm" data-len="999">All Matching</button>
+              <button type="button" class="chip chip-sm" id="chip-timer-toggle">⏱ Timer: Off</button>
+            </div>
+
+            <div style="margin-top:14px;">
+              <button type="button" class="btn btn-primary" id="btn-start-session">
+                ▶ Start Practice (10 of 67 matching)
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="home-right">
+          <div style="display:flex;align-items:center;justify-content:space-between;margin:0 2px 10px;">
+            <div class="section-label" style="margin:0;">All 10 RHCSA 9.3 Exam Domains</div>
+            <span style="font-size:12px;color:var(--text-muted);" id="domain-hint-label">Tap any domain to drill it</span>
+          </div>
+          <div class="domain-grid" id="home-domain-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PRACTICE / QUIZ SCREEN ==================== -->
+    <section id="screen-practice" class="screen">
+      <div id="quiz-empty-state" class="card hidden" style="text-align:center;padding:34px 20px;">
+        <div style="font-size:36px;margin-bottom:8px;">🐧</div>
+        <div style="font-weight:800;font-size:18px;margin-bottom:6px;">No Active Practice Session</div>
+        <div style="color:var(--text-muted);font-size:14px;margin-bottom:16px;">Pick your focus on Home or start a quick session right now.</div>
+        <button type="button" class="btn btn-primary" id="btn-quick-launch" style="max-width:340px;">▶ Start 10-Question Practice</button>
+      </div>
+
+      <div id="quiz-active-wrap" class="hidden">
+        <div class="quiz-topbar">
+          <button type="button" class="btn btn-ghost" id="btn-quiz-exit">← Exit</button>
+          <div style="font-weight:800;font-size:14px;" id="quiz-counter">1 / 10</div>
+          <div class="timer-pill hidden" id="quiz-timer">10:00</div>
+        </div>
+
+        <div class="progress-track" style="margin-bottom:14px;">
+          <div class="progress-fill" id="quiz-progress-bar" style="width: 10%;"></div>
+        </div>
+
+        <div class="card">
+          <div class="quiz-badges">
+            <span class="q-badge" id="q-domain-badge">Containers</span>
+            <span class="q-badge" id="q-type-badge">Multiple Choice</span>
+            <span class="q-badge" id="q-baseline-badge">Baseline: 0%</span>
+          </div>
+
+          <div class="q-prompt" id="q-prompt">Question prompt loads here...</div>
+          <div id="q-interactive-area"></div>
+          <div id="q-hint-box" class="hint-box hidden"></div>
+          <div id="q-feedback-box" class="feedback-box hidden"></div>
+
+          <div class="btn-row" id="q-actions-pre">
+            <button type="button" class="btn btn-secondary" id="btn-show-hint" style="flex:0.65;">💡 Hint</button>
+            <button type="button" class="btn btn-primary" id="btn-check-answer" style="flex:1.35;">Check Answer</button>
+          </div>
+          <div class="btn-row hidden" id="q-actions-post">
+            <button type="button" class="btn btn-primary" id="btn-next-question">Next Question →</button>
+          </div>
+          <div class="kb-hint">⌨️ iPad Keyboard Shortcuts: Keys 1–4 select MCQ • H for Hint • Enter to Check / Next</div>
+        </div>
+      </div>
+
+      <div id="quiz-summary-wrap" class="card hidden" style="text-align:center;">
+        <div style="font-size:44px;margin-bottom:6px;" id="summary-emoji">🎉</div>
+        <div style="font-weight:800;font-size:22px;" id="summary-title">Session Complete!</div>
+        <div style="font-size:14.5px;color:var(--text-muted);margin:6px 0 16px;" id="summary-subtitle"></div>
+        <div class="stat-grid" id="summary-stats"></div>
+        <div id="summary-domain-breakdown" style="text-align:left;margin-bottom:16px;"></div>
+        <div class="btn-row">
+          <button type="button" class="btn btn-secondary" id="btn-summary-home">🏠 Home</button>
+          <button type="button" class="btn btn-primary" id="btn-summary-retry-missed">🔁 Retry Missed</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== RHYTHMS / CHEAT SHEET SCREEN ==================== -->
+    <section id="screen-rhythms" class="screen">
+      <div class="card" style="padding:14px 16px;">
+        <div style="font-weight:800;font-size:17px;">🧭 Calm Step-by-Step Rhythms</div>
+        <div style="font-size:13.5px;color:var(--text-muted);margin-top:3px;">
+          Don't panic-memorize 50 commands. Learn the short 3–5 beat rhythm for each scary topic — and remember you have <code style="color:var(--amber);">man</code> &amp; <code style="color:var(--amber);">--help</code> on the real exam!
+        </div>
+      </div>
+      <div id="rhythms-list"></div>
+    </section>
+
+    <!-- ==================== STATS SCREEN ==================== -->
+    <section id="screen-stats" class="screen">
+      <div class="stat-grid">
+        <div class="stat-tile">
+          <div class="stat-val" id="stat-mastered" style="color:var(--green);">0</div>
+          <div class="stat-lbl">Mastered / 111</div>
+        </div>
+        <div class="stat-tile">
+          <div class="stat-val" id="stat-accuracy" style="color:var(--blue);">—</div>
+          <div class="stat-lbl">Accuracy</div>
+        </div>
+        <div class="stat-tile">
+          <div class="stat-val" id="stat-missed" style="color:var(--red);">0</div>
+          <div class="stat-lbl">In Review Queue</div>
+        </div>
+      </div>
+
+      <div class="stats-split">
+        <div>
+          <div class="card">
+            <div class="section-label" style="margin-top:0;">Accuracy by Question Type</div>
+            <div id="stats-by-type"></div>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn btn-primary" id="btn-drill-missed">🔁 Drill Missed Queue</button>
+          </div>
+          <div class="btn-row" style="margin-top:8px;">
+            <button type="button" class="btn btn-secondary" id="btn-reset-progress" style="color:#f87171;">🗑 Reset Saved Progress</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="section-label" style="margin-top:0;">All 10 Domains — Baseline vs App Mastery</div>
+          <div id="stats-by-domain"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav" aria-label="Compact Navigation">
+    <button type="button" class="nav-item active" data-tab="home"><span class="nav-ico">🏠</span><span>Home</span></button>
+    <button type="button" class="nav-item" data-tab="practice"><span class="nav-ico">⚡</span><span>Practice</span></button>
+    <button type="button" class="nav-item" data-tab="rhythms"><span class="nav-ico">🧭</span><span>Rhythms</span></button>
+    <button type="button" class="nav-item" data-tab="stats"><span class="nav-ico">📊</span><span>Stats</span></button>
+  </nav>
+
+  <script>
+// RHCSA 9.3 (EX200) Complete Question Bank — All 10 Official Exam Domains
+// Question types: "mcq", "dnd-order", "dnd-match", "fib"
+
+window.RHCSA_DOMAINS = [
+  {
+    id: "containers",
+    name: "Manage containers",
+    shortName: "Containers",
+    baselineScore: 0,
+    priority: "critical",
+    icon: "📦",
+    summary: "Rootless Podman, registries, :Z volumes, systemd user services, linger & Containerfiles."
+  },
+  {
+    id: "scripts",
+    name: "Create simple shell scripts",
+    shortName: "Shell Scripts",
+    baselineScore: 0,
+    priority: "critical",
+    icon: "📜",
+    summary: "Bash shebang, find flags (-size, -perm, -type f), conditionals, loops, exit codes & /usr/local/bin."
+  },
+  {
+    id: "storage",
+    name: "Configure local storage",
+    shortName: "Local Storage",
+    baselineScore: 25,
+    priority: "high",
+    icon: "💾",
+    summary: "MBR/GPT partitions (fdisk/parted), swap partitions, LVM PVs/VGs/LVs, extent sizing & resizing."
+  },
+  {
+    id: "filesystems",
+    name: "Create and configure file systems",
+    shortName: "File Systems",
+    baselineScore: 50,
+    priority: "high",
+    icon: "🗂️",
+    summary: "ext4/xfs/vfat formatting, /etc/fstab persistence, findmnt --verify, autofs NFS maps, SGID & ACLs."
+  },
+  {
+    id: "running",
+    name: "Operate running systems",
+    shortName: "Running Systems",
+    baselineScore: 50,
+    priority: "high",
+    icon: "⚙️",
+    summary: "GRUB root password reset (rd.break & .autorelabel), tuned profiles, persistent journald, targets & processes."
+  },
+  {
+    id: "deploy",
+    name: "Deploy, configure and maintain systems",
+    shortName: "Deploy & Maintain",
+    baselineScore: 71,
+    priority: "medium",
+    icon: "🛠️",
+    summary: "DNF repositories on both nodes, chronyd NTP sync, cron/at scheduling & systemd units."
+  },
+  {
+    id: "tools",
+    name: "Understand and use essential tools",
+    shortName: "Essential Tools",
+    baselineScore: 80,
+    priority: "medium",
+    icon: "🔧",
+    summary: "tar archives (gzip/bzip2/xz), grep, find -exec, soft/hard links, I/O redirection & umask."
+  },
+  {
+    id: "networking",
+    name: "Manage basic networking",
+    shortName: "Networking",
+    baselineScore: 100,
+    priority: "mastered",
+    icon: "🌐",
+    summary: "nmcli static IPv4/gateway/DNS, autoconnect, hostnamectl & /etc/hosts verification."
+  },
+  {
+    id: "users",
+    name: "Manage users and groups",
+    shortName: "Users & Groups",
+    baselineScore: 100,
+    priority: "mastered",
+    icon: "👥",
+    summary: "useradd/usermod/groupadd, UIDs, nologin shells, /etc/login.defs, chage & sudoers."
+  },
+  {
+    id: "security",
+    name: "Manage security",
+    shortName: "Security",
+    baselineScore: 100,
+    priority: "mastered",
+    icon: "🛡️",
+    summary: "SELinux enforcing mode, semanage port/fcontext, restorecon, booleans, firewalld & SSH."
+  }
+];
+
+window.RHCSA_QUESTIONS = [
+  // =========================================================================
+  // DOMAIN 1: MANAGE CONTAINERS (0% Baseline — 14 questions)
+  // =========================================================================
+  {
+    id: "c1",
+    domain: "containers",
+    type: "dnd-order",
+    prompt: "Put the steps to configure a rootless Podman container as a persistent systemd service (for user wallah) in the exact right order:",
+    items: [
+      "Create & chown host directories as root, then run loginctl enable-linger wallah",
+      "Connect as the user via ssh wallah@localhost (NOT su -)",
+      "podman login, podman pull, and podman run -d --name ascii2pdf -v ...:Z <image>",
+      "mkdir -p ~/.config/systemd/user && cd ~/.config/systemd/user && podman generate systemd --new --files --name ascii2pdf",
+      "podman stop ascii2pdf && podman rm ascii2pdf",
+      "systemctl --user daemon-reload && systemctl --user enable --now container-ascii2pdf.service"
+    ],
+    hint: "Host prep + linger first, then real SSH session, run container, generate unit file, remove manual container, then reload & enable.",
+    explanation: "With --new, systemd manages the container lifecycle from scratch. You must stop and remove the manually started container before enabling the generated unit, and loginctl enable-linger ensures it starts at boot without anyone logging in."
+  },
+  {
+    id: "c2",
+    domain: "containers",
+    type: "mcq",
+    prompt: "You switched to user 'wallah' with 'su - wallah' and ran 'systemctl --user daemon-reload', but got: 'Failed to connect to bus: No medium found'. Why?",
+    options: [
+      "su - does not initialize a pam_systemd user session (XDG_RUNTIME_DIR / D-Bus); you must log in with 'ssh wallah@localhost'",
+      "The container image was not pulled yet",
+      "SELinux is blocking systemd user services",
+      "podman must be run with sudo for systemd user units"
+    ],
+    answer: 0,
+    hint: "Think about how pam_systemd creates /run/user/<UID>.",
+    explanation: "su - preserves the wrong session context and does not start the user's D-Bus/systemd manager. Always use 'ssh <user>@localhost' (or machinectl shell) when working with 'systemctl --user'."
+  },
+  {
+    id: "c3",
+    domain: "containers",
+    type: "mcq",
+    prompt: "Your rootless container service 'container-ascii2pdf.service' worked before reboot, but after reboot it is NOT running until you SSH in as the user. What did you miss?",
+    options: [
+      "loginctl enable-linger <user>",
+      "podman commit ascii2pdf",
+      "systemctl enable podman.service",
+      "chmod 777 ~/.config/systemd/user"
+    ],
+    answer: 0,
+    hint: "How does systemd know to start a user's services at boot before they log in?",
+    explanation: "Without 'loginctl enable-linger <user>', systemd only starts a user's --user services when they log in and kills them when they log out. Verify with: loginctl show-user <user> -p Linger (must say Linger=yes)."
+  },
+  {
+    id: "c4",
+    domain: "containers",
+    type: "fib",
+    prompt: "Enable systemd lingering for user 'wallah' so their rootless container service starts automatically at boot:",
+    template: "[root@node1 ~]# ______ ______ wallah",
+    blanks: [
+      { accept: ["loginctl"], placeholder: "command" },
+      { accept: ["enable-linger"], placeholder: "subcommand" }
+    ],
+    hint: "Uses loginctl to turn on lingering for the user.",
+    explanation: "Run 'loginctl enable-linger wallah' and confirm with 'loginctl show-user wallah -p Linger' -> Linger=yes."
+  },
+  {
+    id: "c5",
+    domain: "containers",
+    type: "fib",
+    prompt: "Run a detached rootless container named 'ascii2pdf' mounting /opt/files to /opt/incoming with the private SELinux volume label:",
+    template: "[wallah@node1 ~]$ podman run -d --name ascii2pdf -v /opt/files:/opt/incoming______ registry.lab.example.com/monitor:latest",
+    blanks: [
+      { accept: [":Z", ":z"], placeholder: "SELinux suffix" }
+    ],
+    hint: "Two characters appended to the -v mount to relabel the host directory for SELinux.",
+    explanation: "Appending ':Z' tells Podman to relabel the host directory to SELinux type container_file_t for private container use (no spaces around colons!)."
+  },
+  {
+    id: "c6",
+    domain: "containers",
+    type: "fib",
+    prompt: "Inside ~/.config/systemd/user, generate a systemd unit file for container 'ascii2pdf' that recreates a fresh container on every start:",
+    template: "[wallah@node1 user]$ podman generate systemd ______ ______ --name ascii2pdf",
+    blanks: [
+      { accept: ["--new", "--files"], placeholder: "flag 1" },
+      { accept: ["--files", "--new"], placeholder: "flag 2" }
+    ],
+    unordered: true,
+    hint: "Two flags: one tells systemd to create/delete fresh containers, one writes the .service file to disk.",
+    explanation: "'podman generate systemd --new --files --name ascii2pdf' creates container-ascii2pdf.service in the current directory (~/.config/systemd/user)."
+  },
+  {
+    id: "c7",
+    domain: "containers",
+    type: "dnd-match",
+    prompt: "Match each Podman / rootless container flag or command to its exact purpose:",
+    pairs: [
+      { left: ":Z on -v mount", right: "Relabels host dir to container_file_t for SELinux" },
+      { left: "--new", right: "Makes systemd recreate a fresh container each start" },
+      { left: "--files", right: "Writes container-<name>.service into current dir" },
+      { left: "loginctl enable-linger", right: "Starts user systemd services at boot without login" },
+      { left: "systemctl --user daemon-reload", right: "Makes systemd detect newly generated unit files" }
+    ],
+    hint: "Think about what breaks if each one is missing: SELinux, boot persistence, unit discovery.",
+    explanation: "Every single one of these 5 pieces is essential for a 100% score on the RHCSA 9.3 rootless container objective."
+  },
+  {
+    id: "c8",
+    domain: "containers",
+    type: "mcq",
+    prompt: "Where MUST rootless user systemd service unit files (such as container-ascii2pdf.service) be placed for user 'wallah'?",
+    options: [
+      "/home/wallah/.config/systemd/user/",
+      "/etc/systemd/system/",
+      "/usr/lib/systemd/user/",
+      "/var/lib/containers/systemd/"
+    ],
+    answer: 0,
+    hint: "It lives inside the user's hidden .config directory.",
+    explanation: "User systemd units go in ~/.config/systemd/user/ (create it with 'mkdir -p ~/.config/systemd/user')."
+  },
+  {
+    id: "c9",
+    domain: "containers",
+    type: "mcq",
+    prompt: "Your rootless container starts, but writing to the mounted /opt/incoming directory fails with 'Permission denied' even though you used ':Z'. What is the most likely cause?",
+    options: [
+      "The host directory /opt/files is still owned by root instead of the rootless user",
+      "You forgot to enable firewalld port 80",
+      "You need to run podman with --privileged",
+      "The image needs to be tagged :v2"
+    ],
+    answer: 0,
+    hint: "SELinux (:Z) is only half of permissions — what about standard Linux ownership?",
+    explanation: "Standard DAC ownership still applies! As root, you must 'chown -R <user>:<user> /opt/files /opt/processed' before mounting them into a rootless container."
+  },
+  {
+    id: "c10",
+    domain: "containers",
+    type: "fib",
+    prompt: "Reload user systemd units and both enable and immediately start 'container-ascii2pdf.service':",
+    template: "[wallah@node1 user]$ systemctl --user daemon-reload && systemctl ______ ______ container-ascii2pdf.service",
+    blanks: [
+      { accept: ["--user"], placeholder: "scope" },
+      { accept: ["enable --now", "--now enable"], placeholder: "enable + start" }
+    ],
+    hint: "Remember --user and the 'enable --now' combo.",
+    explanation: "'systemctl --user enable --now container-ascii2pdf.service' both enables it for boot and starts it immediately."
+  },
+  {
+    id: "c11",
+    domain: "containers",
+    type: "mcq",
+    prompt: "What happens if you run 'podman generate systemd --new --files --name ascii2pdf' and immediately run 'systemctl --user enable --now container-ascii2pdf.service' WITHOUT stopping and removing the manual container first?",
+    options: [
+      "The systemd service fails because a container named 'ascii2pdf' already exists (name conflict)",
+      "Podman automatically deletes the old container",
+      "Two containers named ascii2pdf run side by side",
+      "Nothing happens until reboot"
+    ],
+    answer: 0,
+    hint: "Remember --new runs 'podman run --name ascii2pdf ...' inside ExecStart.",
+    explanation: "Always run 'podman stop ascii2pdf && podman rm ascii2pdf' after generating the --new unit file so systemd can create and own the container cleanly."
+  },
+  {
+    id: "c12",
+    domain: "containers",
+    type: "fib",
+    prompt: "Build a container image tagged 'myweb:v1' from a Containerfile located in the current directory:",
+    template: "[wallah@node1 app]$ podman ______ ______ myweb:v1 .",
+    blanks: [
+      { accept: ["build"], placeholder: "subcommand" },
+      { accept: ["-t", "--tag"], placeholder: "tag flag" }
+    ],
+    hint: "Standard build command + short flag for tag.",
+    explanation: "'podman build -t myweb:v1 .' builds an image from ./Containerfile (or ./Dockerfile) in the current directory."
+  },
+  {
+    id: "c13",
+    domain: "containers",
+    type: "mcq",
+    prompt: "Which command lets you inspect the environment variables, entrypoint, or exposed ports of a pulled image without starting a container?",
+    options: [
+      "podman inspect <image>",
+      "podman ps -a <image>",
+      "podman logs <image>",
+      "podman status <image>"
+    ],
+    answer: 0,
+    hint: "Same subcommand used for inspecting containers or images in JSON.",
+    explanation: "'podman inspect <image>' (or 'skopeo inspect' for remote images) displays metadata including Env, Cmd, Entrypoint, and ExposedPorts."
+  },
+  {
+    id: "c14",
+    domain: "containers",
+    type: "mcq",
+    prompt: "When configuring an unauthenticated/insecure HTTP registry or checking default search registries for Podman, which config file do you check?",
+    options: [
+      "/etc/containers/registries.conf",
+      "/etc/podman/registry.cfg",
+      "/etc/yum.repos.d/containers.repo",
+      "/etc/systemd/podman.conf"
+    ],
+    answer: 0,
+    hint: "Lives under /etc/containers/.",
+    explanation: "System-wide registry search order and insecure registry settings are in /etc/containers/registries.conf (or per-user in ~/.config/containers/registries.conf)."
+  },
+
+  // =========================================================================
+  // DOMAIN 2: CREATE SIMPLE SHELL SCRIPTS (0% Baseline — 14 questions)
+  // =========================================================================
+  {
+    id: "s1",
+    domain: "scripts",
+    type: "dnd-order",
+    prompt: "Put the steps to create and verify the '/usr/local/bin/myfind' script in the exact right order:",
+    items: [
+      "Open /usr/local/bin/myfind in vim",
+      "Write #!/bin/bash at line 1, column 1 (no leading spaces)",
+      "Add: find /usr/share -type f -size -10M -perm /2000 > /root/mylocate",
+      "Save & quit vim, then run chmod 755 /usr/local/bin/myfind",
+      "Execute 'myfind' directly from the shell to run it",
+      "Verify output with 'cat /root/mylocate' and check exit code 'echo $?'"
+    ],
+    hint: "Write file with proper shebang, set execute permission, run it, verify output.",
+    explanation: "Every RHCSA script must have an unindented #!/bin/bash shebang, execute permissions (+x / 755), and be executed at least once so any required output file exists and is verified."
+  },
+  {
+    id: "s2",
+    domain: "scripts",
+    type: "mcq",
+    prompt: "You wrote 'find /usr/share -type f -size +400K -size -800K > /root/myfiles' and got an empty file and an error. Why?",
+    options: [
+      "In GNU find, KiB MUST be lowercase 'k' (+400k -800k), whereas MiB is uppercase 'M' and GiB is uppercase 'G'",
+      "find cannot use two -size flags in one command",
+      "You must use -bytes instead of -size",
+      "/usr/share cannot be searched by root"
+    ],
+    answer: 0,
+    hint: "Watch the letter case on k vs M vs G!",
+    explanation: "GNU find is strictly case-sensitive on size suffixes: 'c' (bytes), 'k' (KiB — LOWERCASE!), 'M' (MiB — UPPERCASE!), 'G' (GiB — UPPERCASE!). Using +400K or -10m throws an Invalid argument error!"
+  },
+  {
+    id: "s3",
+    domain: "scripts",
+    type: "fib",
+    prompt: "Complete the command to find all regular files under /usr/share smaller than 10 MiB with the SGID bit set and save paths to /root/mylocate:",
+    template: "find /usr/share ______ ______ -size ______ -perm ______ > /root/mylocate",
+    blanks: [
+      { accept: ["-type"], placeholder: "type flag" },
+      { accept: ["f"], placeholder: "regular file" },
+      { accept: ["-10M"], placeholder: "size" },
+      { accept: ["/2000", "/g+s", "/g=s", "-2000", "-g+s", "-g=s"], placeholder: "SGID perm" }
+    ],
+    hint: "Regular file is -type f; smaller than 10 MiB is -10M; SGID is /2000 or /g+s.",
+    explanation: "'-type f' filters to regular files only (excluding SGID directories!), '-size -10M' uses uppercase M, and '-perm /2000' (or /g+s) matches files with SGID set."
+  },
+  {
+    id: "s4",
+    domain: "scripts",
+    type: "dnd-match",
+    prompt: "Match each GNU 'find' permission expression to what it matches:",
+    pairs: [
+      { left: "-perm /4000", right: "Files with the SUID bit set (any other bits allowed)" },
+      { left: "-perm /2000", right: "Files with the SGID bit set (any other bits allowed)" },
+      { left: "-perm /1000", right: "Items with the Sticky bit set" },
+      { left: "-perm 2000", right: "ONLY exact mode 2000 (no rwx bits — almost always wrong!)" },
+      { left: "! -perm /4000", right: "Files that do NOT have SUID set" }
+    ],
+    hint: "A leading slash '/' means 'at least this bit is set'; no prefix means exact match.",
+    explanation: "Forgetting the '/' in '-perm /2000' or '-perm /4000' is one of the top reasons RHCSA find scripts return zero results."
+  },
+  {
+    id: "s5",
+    domain: "scripts",
+    type: "fib",
+    prompt: "Complete the command inside a script that finds regular files in /etc between 30 KiB and 60 KiB and copies them (preserving attributes) into /root/data:",
+    template: "find /etc -type f -size ______ -size ______ -exec cp -a {} /root/data/ ______",
+    blanks: [
+      { accept: ["+30k"], placeholder: "> 30 KiB" },
+      { accept: ["-60k"], placeholder: "< 60 KiB" },
+      { accept: ["\\;"], placeholder: "terminator" }
+    ],
+    hint: "Lowercase k for KiB, and -exec ends with an escaped semicolon.",
+    explanation: "'+30k' and '-60k' use lowercase k; '-exec ... \\;' executes cp -a for each matching file. Also include 'mkdir -p /root/data' on the line before!"
+  },
+  {
+    id: "s6",
+    domain: "scripts",
+    type: "mcq",
+    prompt: "You placed a script in /usr/local/bin/newsearch, set chmod +x, and ran 'newsearch'. Why did it fail with an error when line 1 was '    #!/bin/bash' (indented with 4 spaces)?",
+    options: [
+      "The #! shebang magic bytes MUST start at byte 0 (line 1, column 1) with no leading spaces",
+      "Scripts in /usr/local/bin must end with .sh",
+      "Bash does not allow scripts under /usr/local/bin",
+      "You must use #!/bin/sh on RHEL 9"
+    ],
+    answer: 0,
+    hint: "The Linux kernel inspects the very first two bytes of an executable file.",
+    explanation: "Leading spaces before '#!' prevent the kernel from recognizing the interpreter directive! Always start line 1 at column 1 with '#!/bin/bash'."
+  },
+  {
+    id: "s7",
+    domain: "scripts",
+    type: "fib",
+    prompt: "Complete this bash conditional script that prints 'fedora' if $1 is 'redhat', otherwise prints an error to stderr and exits with code 1:",
+    template: "if [ \"$1\" = \"redhat\" ]; then\n  echo \"fedora\"\nelse\n  echo \"Usage: $0 redhat\" ______\n  ______ 1\n______",
+    blanks: [
+      { accept: [">&2", "1>&2"], placeholder: "stderr redirect" },
+      { accept: ["exit"], placeholder: "return code cmd" },
+      { accept: ["fi"], placeholder: "close if" }
+    ],
+    hint: "Redirect stdout to fd 2 (stderr), exit 1, and close 'if' backwards.",
+    explanation: "'>&2' sends output to standard error, 'exit 1' sets a non-zero exit status, and 'fi' closes an 'if' block."
+  },
+  {
+    id: "s8",
+    domain: "scripts",
+    type: "mcq",
+    prompt: "Why should a 'find' script that writes results to '/root/mylocate' use '>' instead of '>>'?",
+    options: [
+      "'>' overwrites cleanly so when the grading script re-runs your script, results are not duplicated",
+      "'>>' does not create the file if it doesn't exist",
+      "'>>' only redirects stderr",
+      "'>' runs faster on XFS"
+    ],
+    answer: 0,
+    hint: "Remember: the RHCSA grader often re-executes your script!",
+    explanation: "If you ran your script to test it and used '>>', the grader running your script a second time would double every line in /root/mylocate and fail the check."
+  },
+  {
+    id: "s9",
+    domain: "scripts",
+    type: "dnd-order",
+    prompt: "Arrange these lines into a valid bash 'case' script that maps 'foo' -> 'bar', 'bar' -> 'foo', and handles any other argument:",
+    items: [
+      "#!/bin/bash",
+      "case \"$1\" in",
+      "  foo) echo \"bar\" ;;",
+      "  bar) echo \"foo\" ;;",
+      "  *) echo \"Usage: $0 foo|bar\" >&2; exit 1 ;;",
+      "esac"
+    ],
+    hint: "Shebang, case header, specific patterns, wildcard fallback *, then 'case' spelled backwards.",
+    explanation: "A 'case' statement is cleaner and less typo-prone than nested if/elif brackets under exam pressure."
+  },
+  {
+    id: "s10",
+    domain: "scripts",
+    type: "fib",
+    prompt: "Make '/usr/local/bin/myfind' executable by everyone:",
+    template: "[root@node1 ~]# ______ ______ /usr/local/bin/myfind",
+    blanks: [
+      { accept: ["chmod"], placeholder: "command" },
+      { accept: ["+x", "a+x", "755", "0755"], placeholder: "mode" }
+    ],
+    hint: "Change file mode to add execute permission.",
+    explanation: "'chmod +x /usr/local/bin/myfind' or 'chmod 755 /usr/local/bin/myfind' makes the script executable."
+  },
+  {
+    id: "s11",
+    domain: "scripts",
+    type: "mcq",
+    prompt: "In a bash script, what does the syntax 'if [\"$1\"=\"foo\"]' cause?",
+    options: [
+      "A syntax error — spaces are REQUIRED inside [ and ] and around the '=' operator",
+      "It works identically to if [ \"$1\" = \"foo\" ]",
+      "It assigns 'foo' to $1",
+      "It checks if $1 is a file"
+    ],
+    answer: 0,
+    hint: "'[' is actually a command (like 'test'), so it needs whitespace separating its arguments.",
+    explanation: "Always put spaces after '[', before ']', and on both sides of '=': if [ \"$1\" = \"foo\" ]; then"
+  },
+  {
+    id: "s12",
+    domain: "scripts",
+    type: "dnd-match",
+    prompt: "Match each special Bash script variable to what it represents:",
+    pairs: [
+      { left: "$0", right: "Name/path of the script itself" },
+      { left: "$1", right: "First command-line argument passed to the script" },
+      { left: "$#", right: "Total number of arguments passed to the script" },
+      { left: "$?", right: "Exit status of the most recently executed command" },
+      { left: "$@", right: "All command-line arguments as separate quoted words" }
+    ],
+    hint: "Think: 0=script, 1=first arg, #=count, ?=status.",
+    explanation: "Knowing $1, $#, $?, and $@ lets you handle any argument-checking or exit-code requirement on EX200."
+  },
+  {
+    id: "s13",
+    domain: "scripts",
+    type: "fib",
+    prompt: "Complete this 'for' loop that creates every username listed in /root/users.txt:",
+    template: "#!/bin/bash\n______ user in $(cat /root/users.txt); ______\n  useradd \"$user\"\n______",
+    blanks: [
+      { accept: ["for"], placeholder: "loop keyword" },
+      { accept: ["do"], placeholder: "start body" },
+      { accept: ["done"], placeholder: "end loop" }
+    ],
+    hint: "Classic bash loop structure: for ... do ... done.",
+    explanation: "Standard bash loop: 'for var in ...; do ... done'. Always quote \"$user\" inside the loop body."
+  },
+  {
+    id: "s14",
+    domain: "scripts",
+    type: "mcq",
+    prompt: "You blanked out on the exact '-size' or '-perm' flag syntax for 'find' during the exam. What is the fastest offline way to verify it right on the RHEL 9 VM?",
+    options: [
+      "Run 'man find', then type '/-size' or '/-perm' and press Enter (press 'n' for next match)",
+      "Reinstall findutils with dnf",
+      "Check /etc/find.conf",
+      "Run systemctl status find"
+    ],
+    answer: 0,
+    hint: "Remember: man pages are your legal cheat sheet during EX200!",
+    explanation: "In 'man find', searching '/-size' immediately lists the exact unit letters (c, k, M, G), and '/-perm' explains -perm /mode vs -perm -mode."
+  },
+
+  // =========================================================================
+  // DOMAIN 3: CONFIGURE LOCAL STORAGE (25% Baseline — 14 questions)
+  // =========================================================================
+  {
+    id: "st1",
+    domain: "storage",
+    type: "dnd-order",
+    prompt: "Put the steps to create a persistent 512 MiB swap partition on /dev/vdb (without altering existing swap) in order:",
+    items: [
+      "Inspect existing partitions & swap with lsblk -f and swapon --show",
+      "Create a +512M partition in fdisk /dev/vdb, set type to Linux swap, and write (w)",
+      "Run udevadm settle (or partprobe /dev/vdb)",
+      "Format the partition as swap: mkswap /dev/vdb2",
+      "Copy UUID from blkid /dev/vdb2 and add 'UUID=... none swap defaults 0 0' to /etc/fstab",
+      "Run systemctl daemon-reload && swapon -a && swapon --show"
+    ],
+    hint: "Inspect -> partition -> settle -> mkswap -> fstab -> swapon -a.",
+    explanation: "Using fdisk with '+512M' guarantees 512 MiB (avoiding parted's MB vs MiB mistake), and 'swapon -a' verifies your /etc/fstab entry immediately!"
+  },
+  {
+    id: "st2",
+    domain: "storage",
+    type: "dnd-order",
+    prompt: "Put the steps to create LV 'database' (50 extents) in VG 'datastore' (16 MiB PE size) on /dev/vdb in order:",
+    items: [
+      "Calculate size + headroom: 50 × 16 MiB = 800 MiB → create a +900M LVM partition in fdisk & run udevadm settle",
+      "Initialize the physical volume: pvcreate /dev/vdb3",
+      "Create the volume group with 16 MiB extents: vgcreate -s 16M datastore /dev/vdb3",
+      "Verify PE size and >=50 free PEs with vgdisplay datastore",
+      "Create the logical volume: lvcreate -l 50 -n database datastore",
+      "Verify with lvs (should show 800.00m / 50 extents)"
+    ],
+    hint: "Partition (with headroom!) -> PV -> VG (-s 16M) -> check Free PE -> LV (-l 50).",
+    explanation: "Always give the partition +32 to +100 MiB of headroom above (extents × PE size) so LVM metadata doesn't leave you 1 extent short!"
+  },
+  {
+    id: "st3",
+    domain: "storage",
+    type: "mcq",
+    prompt: "You need 50 extents with a 16 MiB PE size (800 MiB total). You created an 800 MiB partition and ran 'lvcreate -l 50 -n database datastore', and it failed with 'Insufficient free space: 50 extents needed, but only 49 available'. Why?",
+    options: [
+      "LVM reserves metadata space at the start of the PV, consuming part of the first extent — make the partition ~850–900 MiB instead",
+      "16 MiB extents are not supported on RHEL 9",
+      "You should have used -L 50 instead of -l 50",
+      "You need to run mkfs before lvcreate"
+    ],
+    answer: 0,
+    hint: "Where does LVM store PV/VG metadata on the partition?",
+    explanation: "LVM metadata reduces usable PV space by up to 1 PE. Giving yourself +64 to +100 MiB buffer when partitioning prevents this classic exam trap."
+  },
+  {
+    id: "st4",
+    domain: "storage",
+    type: "mcq",
+    prompt: "You used 'parted /dev/vdb mkpart myswap linux-swap 1001MB 1501MB' for a 512 MiB swap requirement. Why might this fail grading?",
+    options: [
+      "parted treats 'MB' as decimal megabytes (500 MB ≈ 476 MiB), which is undersized for a 512 MiB requirement — use MiB in parted or +512M in fdisk",
+      "parted cannot create swap partitions",
+      "Swap partitions cannot start at 1001MB",
+      "linux-swap is only valid on MBR disks"
+    ],
+    answer: 0,
+    hint: "Look closely at MB (1000^2) vs MiB (1024^2).",
+    explanation: "512 MiB = 537 MB! Using 'fdisk' with '+512M' always creates binary MiB and works on both MBR and GPT disks in RHEL 9."
+  },
+  {
+    id: "st5",
+    domain: "storage",
+    type: "fib",
+    prompt: "Create a volume group named 'datastore' on /dev/vdb3 with a physical extent (PE) size of 16 MiB:",
+    template: "[root@node2 ~]# ______ ______ 16M datastore /dev/vdb3",
+    blanks: [
+      { accept: ["vgcreate"], placeholder: "command" },
+      { accept: ["-s", "--physicalextentsize"], placeholder: "PE size flag" }
+    ],
+    hint: "vgcreate + short flag for physical extent Size.",
+    explanation: "'vgcreate -s 16M datastore /dev/vdb3' sets the PE size to 16 MiB. Always verify with 'vgdisplay datastore'."
+  },
+  {
+    id: "st6",
+    domain: "storage",
+    type: "fib",
+    prompt: "Create a logical volume named 'database' inside VG 'datastore' with a size of exactly 50 extents:",
+    template: "[root@node2 ~]# ______ ______ 50 ______ database datastore",
+    blanks: [
+      { accept: ["lvcreate"], placeholder: "command" },
+      { accept: ["-l", "--extents"], placeholder: "extents flag" },
+      { accept: ["-n", "--name"], placeholder: "name flag" }
+    ],
+    hint: "Lowercase -l is for logical extents; uppercase -L is for size in MiB/GiB.",
+    explanation: "'lvcreate -l 50 -n database datastore' allocates 50 extents. Double-check lowercase '-l' (extents) vs uppercase '-L' (size)!"
+  },
+  {
+    id: "st7",
+    domain: "storage",
+    type: "fib",
+    prompt: "Extend logical volume '/dev/myvol/vo' AND its ext4/xfs filesystem in a single command to a TOTAL size of 300 MiB:",
+    template: "[root@node2 ~]# ______ ______ 300M /dev/myvol/vo",
+    blanks: [
+      { accept: ["lvextend", "lvresize"], placeholder: "command" },
+      { accept: ["-r -L", "-L -r", "-rL", "-Lr", "--resizefs -L", "-L --resizefs"], placeholder: "resize + size flags" }
+    ],
+    hint: "lvextend with -r (auto-resize filesystem) and -L (total target size, NO plus sign).",
+    explanation: "'lvextend -r -L 300M /dev/myvol/vo' (or -rL 300M) sets the total size to 300 MiB and resizes the filesystem automatically. Note: '-L +300M' would ADD 300 MiB instead!"
+  },
+  {
+    id: "st8",
+    domain: "storage",
+    type: "dnd-match",
+    prompt: "Match each LVM flag or command to what it does:",
+    pairs: [
+      { left: "vgcreate -s 16M", right: "Sets Physical Extent (PE) size to 16 MiB" },
+      { left: "lvcreate -l 50", right: "Creates LV with 50 logical extents" },
+      { left: "lvextend -r -L 300M", right: "Resizes LV & filesystem TO 300 MiB total" },
+      { left: "lvextend -r -L +300M", right: "ADDS 300 MiB to current LV & filesystem size" },
+      { left: "vgextend myvg /dev/vdb4", right: "Adds more free disk space to an existing VG" }
+    ],
+    hint: "Watch lowercase -l vs uppercase -L, and 300M vs +300M!",
+    explanation: "Confusing '-l' vs '-L' or '300M' vs '+300M' is the #1 LVM mistake on EX200."
+  },
+  {
+    id: "st9",
+    domain: "storage",
+    type: "mcq",
+    prompt: "You need to resize logical volume '/dev/myvol/vo' from 200 MiB to 500 MiB, but 'vgs' shows VFree is only 100 MiB. What must you do first?",
+    options: [
+      "Create a new partition on free disk space, run pvcreate on it, and run 'vgextend myvol /dev/vdbX'",
+      "Force lvextend with --force",
+      "Unmount /dev/myvol/vo and run xfs_growfs",
+      "Delete and recreate the volume group"
+    ],
+    answer: 0,
+    hint: "Where does an LV pull additional space from?",
+    explanation: "An LV can only grow using free space inside its VG. Always check 'vgs' first; if VFree is too small, add a new PV to the VG using 'vgextend'."
+  },
+  {
+    id: "st10",
+    domain: "storage",
+    type: "mcq",
+    prompt: "Can you shrink (reduce) an XFS filesystem on RHEL 9.3 using 'lvreduce -r'?",
+    options: [
+      "No — XFS cannot be shrunk; only ext2/ext3/ext4 filesystems can be shrunk (and only while unmounted)",
+      "Yes, as long as it is unmounted first",
+      "Yes, online with xfs_shrink",
+      "Yes, after running xfs_repair"
+    ],
+    answer: 0,
+    hint: "Remember the classic difference between ext4 and XFS.",
+    explanation: "XFS only supports growing (online). ext2/ext3/ext4 support both growing (online) and shrinking (unmounted, via 'lvreduce -r -L <size>')."
+  },
+  {
+    id: "st11",
+    domain: "storage",
+    type: "dnd-order",
+    prompt: "Put the steps to safely SHRINK an ext4 logical volume '/dev/myvg/mylv' (mounted at /data) to 400 MiB in order:",
+    items: [
+      "Verify filesystem is ext4 (NOT XFS) with df -Th",
+      "Unmount the filesystem: umount /data",
+      "Run filesystem check & resize safely: lvreduce -r -L 400M /dev/myvg/mylv",
+      "Remount from /etc/fstab: mount -a",
+      "Verify both LV and filesystem sizes with lvs and df -Th /data"
+    ],
+    hint: "Check fs type -> unmount -> reduce with -r -> mount -a -> verify.",
+    explanation: "Never shrink an LV without '-r' (or running e2fsck + resize2fs FIRST), otherwise you truncate the filesystem and corrupt all data!"
+  },
+  {
+    id: "st12",
+    domain: "storage",
+    type: "fib",
+    prompt: "Format partition /dev/vdb2 as swap space and activate all swap entries listed in /etc/fstab:",
+    template: "[root@node2 ~]# ______ /dev/vdb2 && ______ -a",
+    blanks: [
+      { accept: ["mkswap"], placeholder: "format swap" },
+      { accept: ["swapon"], placeholder: "enable swap" }
+    ],
+    hint: "mkswap formats; swapon -a activates from /etc/fstab.",
+    explanation: "'mkswap /dev/vdb2' initializes the swap signature (and prints its UUID!), and 'swapon -a' tests your /etc/fstab entry."
+  },
+  {
+    id: "st13",
+    domain: "storage",
+    type: "mcq",
+    prompt: "After writing a new partition table on /dev/vdb, the kernel hasn't created /dev/vdb3 yet. Which command tells the kernel/udev to refresh partition nodes cleanly?",
+    options: [
+      "udevadm settle (or partprobe /dev/vdb)",
+      "mkfs.ext4 /dev/vdb",
+      "systemctl restart fdisk",
+      "mount -a"
+    ],
+    answer: 0,
+    hint: "partprobe notifies the kernel; udevadm settle waits for device nodes.",
+    explanation: "Running 'partprobe /dev/vdb' and/or 'udevadm settle' ensures /dev/vdbX device nodes exist before you run pvcreate or mkswap."
+  },
+  {
+    id: "st14",
+    domain: "storage",
+    type: "mcq",
+    prompt: "What happens if you create a 5th partition on an MBR (msdos) disk without creating an extended partition first?",
+    options: [
+      "It fails — MBR only allows 4 primary partitions (you must make #4 an extended partition to create logical partitions #5+), whereas GPT allows 128 partitions directly",
+      "MBR automatically converts to GPT",
+      "Partition 1 is overwritten",
+      "RHEL 9 does not support MBR disks"
+    ],
+    answer: 0,
+    hint: "Check 'parted /dev/vdb print' or 'fdisk -l' to see if the disk is dos (MBR) or gpt!",
+    explanation: "Always check the disk label first. If it's MBR (dos) and already has 3 primary partitions, make partition 4 an Extended partition so you can create partitions 5, 6, etc."
+  },
+
+  // =========================================================================
+  // DOMAIN 4: CREATE AND CONFIGURE FILE SYSTEMS (50% Baseline — 13 questions)
+  // =========================================================================
+  {
+    id: "fs1",
+    domain: "filesystems",
+    type: "dnd-order",
+    prompt: "Put the steps to format LV '/dev/datastore/database' as vfat and mount it persistently at '/mnt/database' in order:",
+    items: [
+      "Format the LV (install dosfstools if needed): mkfs.vfat /dev/datastore/database",
+      "Create the mount directory: mkdir -p /mnt/database",
+      "Verify device UUID & type with blkid /dev/datastore/database",
+      "Add '/dev/datastore/database /mnt/database vfat defaults 0 0' (or UUID=...) to /etc/fstab",
+      "Run systemctl daemon-reload && mount -a && findmnt --verify",
+      "Confirm mount and type with df -Th /mnt/database"
+    ],
+    hint: "Format LV -> mkdir -> check blkid -> exact fs type in fstab -> daemon-reload + mount -a + findmnt --verify.",
+    explanation: "Always match the exact filesystem type (vfat, ext4, xfs) in /etc/fstab, mount the LV (NEVER the raw PV!), and verify with 'mount -a' and 'findmnt --verify' before rebooting!"
+  },
+  {
+    id: "fs2",
+    domain: "filesystems",
+    type: "mcq",
+    prompt: "Spot the fatal bug in this /etc/fstab line after running 'mkfs.vfat /dev/datastore/database':\n  /dev/datastore/database  /mnt/database  ext4  defaults  0 0",
+    options: [
+      "The filesystem type says 'ext4' instead of 'vfat' — mount -a will fail and reboot will drop into emergency mode!",
+      "defaults is not allowed with vfat",
+      "The dump/fsck fields must be 1 2",
+      "LVs cannot be listed by /dev/vg/lv path"
+    ],
+    answer: 0,
+    hint: "Compare what mkfs created vs column 3 of /etc/fstab!",
+    explanation: "This exact bug appeared in one of your uploaded study guides! Column 3 of /etc/fstab MUST match the formatted filesystem type ('vfat'). Always run 'mount -a' and 'findmnt --verify'!"
+  },
+  {
+    id: "fs3",
+    domain: "filesystems",
+    type: "dnd-order",
+    prompt: "Put the steps to configure autofs indirect wildcard mounts so NFS share 'servera.lab.example.com:/user-homes/production5' mounts at '/localhome/production5' in order:",
+    items: [
+      "Install packages: dnf install -y autofs nfs-utils",
+      "Verify the NFS export exists: showmount -e servera.lab.example.com",
+      "Create /etc/auto.master.d/home.autofs containing: /localhome  /etc/auto.localhome",
+      "Create /etc/auto.localhome containing: *  -rw,sync  servera.lab.example.com:/user-homes/&",
+      "Enable and restart autofs: systemctl enable --now autofs && systemctl restart autofs",
+      "Verify by switching to the user (su - production5), running pwd, touch testfile, and df -Th ."
+    ],
+    hint: "Install -> check export -> .autofs master file -> matching map file with * and & -> enable/restart -> test as user.",
+    explanation: "Make sure the master drop-in ends in '.autofs' AND points to the EXACT filename of your map file! The '*' wildcard + '&' substitution automatically maps any user under /localhome."
+  },
+  {
+    id: "fs4",
+    domain: "filesystems",
+    type: "fib",
+    prompt: "Complete the autofs wildcard map entry in /etc/auto.localhome to mount 'servera.lab.example.com:/user-homes/<user>' read-write:",
+    template: "______  -rw,sync  servera.lab.example.com:/user-homes/______",
+    blanks: [
+      { accept: ["*"], placeholder: "wildcard key" },
+      { accept: ["&"], placeholder: "key substitution" }
+    ],
+    hint: "Asterisk (*) matches any subdirectory name; ampersand (&) substitutes that matched name on the NFS server.",
+    explanation: "'* -rw,sync servera.lab.example.com:/user-homes/&' automatically mounts /localhome/production5 from servera:/user-homes/production5 on demand."
+  },
+  {
+    id: "fs5",
+    domain: "filesystems",
+    type: "mcq",
+    prompt: "You created '/etc/auto.master.d/exam.cfg' with '/localhome /etc/auto.home' and restarted autofs, but nothing automounts. Why?",
+    options: [
+      "Files inside /etc/auto.master.d/ MUST end with the '.autofs' extension (e.g., exam.autofs)",
+      "autofs only reads /etc/fstab",
+      "You must reboot before autofs reads new files",
+      "You must run exportfs -r on the client"
+    ],
+    answer: 0,
+    hint: "Check the required file extension for /etc/auto.master.d/ drop-ins.",
+    explanation: "/etc/auto.master includes '+dir:/etc/auto.master.d', which ONLY parses files ending in '.autofs'!"
+  },
+  {
+    id: "fs6",
+    domain: "filesystems",
+    type: "fib",
+    prompt: "Validate /etc/fstab syntax, mount points, and filesystem types BEFORE rebooting:",
+    template: "[root@node2 ~]# mount -a && ______ ______",
+    blanks: [
+      { accept: ["findmnt"], placeholder: "command" },
+      { accept: ["--verify"], placeholder: "verify flag" }
+    ],
+    hint: "Command that finds/lists mounts + --verify.",
+    explanation: "'findmnt --verify' catches /etc/fstab typos, bad UUIDs, missing mountpoints, and wrong fs types before a reboot can brick your VM!"
+  },
+  {
+    id: "fs7",
+    domain: "filesystems",
+    type: "dnd-order",
+    prompt: "Put the steps to create a collaborative directory '/common/shared' owned by group 'admin', accessible ONLY to root & admin members, where new files inherit group 'admin':",
+    items: [
+      "mkdir -p /common/shared",
+      "chgrp admin /common/shared (or chown :admin /common/shared)",
+      "chmod 2770 /common/shared",
+      "Verify 'drwxrws---' and group 'admin' with ls -ld /common/shared",
+      "Test creating a file as an 'admin' member and verify its group is 'admin'"
+    ],
+    hint: "Create dir -> set group -> set 2770 (SGID + rwx for owner/group, 0 for others) -> verify.",
+    explanation: "The leading '2' in 2770 sets the SGID bit so newly created files inherit the directory's group ('admin'). Lowercase 's' in 'drwxrws---' confirms both execute and SGID are active."
+  },
+  {
+    id: "fs8",
+    domain: "filesystems",
+    type: "fib",
+    prompt: "Set group ownership of /common/shared to 'admin' and set permissions so owner & group have rwx, others have no access, and new files inherit group 'admin':",
+    template: "[root@node1 ~]# chgrp admin /common/shared && chmod ______ /common/shared",
+    blanks: [
+      { accept: ["2770", "g+s,u=rwx,g=rwx,o="], placeholder: "octal mode" }
+    ],
+    hint: "4-digit octal mode: SGID (2) + rwx (7) + rwx (7) + none (0).",
+    explanation: "'chmod 2770 /common/shared' sets drwxrws--- (SGID + full owner/group access, zero access for others)."
+  },
+  {
+    id: "fs9",
+    domain: "filesystems",
+    type: "fib",
+    prompt: "Use ACLs on /var/tmp/fstab to grant user 'natasha' read+write access and deny user 'sarah' all access:",
+    template: "[root@node1 ~]# ______ -m u:natasha:______ /var/tmp/fstab && setfacl -m u:sarah:______ /var/tmp/fstab",
+    blanks: [
+      { accept: ["setfacl"], placeholder: "ACL command" },
+      { accept: ["rw-", "rw"], placeholder: "natasha perms" },
+      { accept: ["---", "-"], placeholder: "sarah perms" }
+    ],
+    hint: "setfacl -m u:<user>:<perms> <file>. Verify with getfacl.",
+    explanation: "'setfacl -m u:natasha:rw-' grants rw and 'setfacl -m u:sarah:---' explicitly denies rwx. Verify with 'getfacl /var/tmp/fstab' and test with 'su - natasha' / 'su - sarah'."
+  },
+  {
+    id: "fs10",
+    domain: "filesystems",
+    type: "mcq",
+    prompt: "You ran 'mkfs.vfat /dev/datastore/database' and got 'command not found'. Which package provides mkfs.vfat on RHEL 9.3?",
+    options: [
+      "dosfstools",
+      "e2fsprogs",
+      "xfsprogs",
+      "vfat-utils"
+    ],
+    answer: 0,
+    hint: "You can also check on the exam using: dnf provides '*/mkfs.vfat'",
+    explanation: "Install 'dosfstools' ('dnf install -y dosfstools'). Remember 'dnf provides */<cmd>' rescues you anytime a command is missing!"
+  },
+  {
+    id: "fs11",
+    domain: "filesystems",
+    type: "mcq",
+    prompt: "In '/etc/fstab', you accidentally listed the raw physical volume '/dev/vdb3' instead of '/dev/datastore/database'. What happens?",
+    options: [
+      "Mount fails because /dev/vdb3 contains an LVM2_member signature, NOT the formatted filesystem — always mount the LV path or LV UUID!",
+      "Linux automatically finds the LV inside /dev/vdb3",
+      "It mounts read-only",
+      "It works only for ext4"
+    ],
+    answer: 0,
+    hint: "Check 'blkid' — the filesystem lives on the LV, not the PV.",
+    explanation: "This exact mistake was in one of your uploaded PDFs! Never put a PV (/dev/vdbX) in /etc/fstab; always put the LV (/dev/vg/lv or its UUID from 'blkid /dev/vg/lv')."
+  },
+  {
+    id: "fs12",
+    domain: "filesystems",
+    type: "dnd-match",
+    prompt: "Match each permission bit or filesystem command to its meaning:",
+    pairs: [
+      { left: "chmod 2770 dir", right: "SGID: new files inside dir inherit dir's group" },
+      { left: "chmod 1777 dir", right: "Sticky bit: users can only delete their own files" },
+      { left: "getfacl file", right: "Displays extended POSIX Access Control Lists" },
+      { left: "blkid", right: "Prints UUID and TYPE of block devices and LVs" },
+      { left: "showmount -e host", right: "Lists NFS shares exported by a remote server" }
+    ],
+    hint: "2=SGID, 1=Sticky, getfacl reads ACLs, blkid shows UUIDs.",
+    explanation: "These 5 commands cover nearly every file-system inspection and permission check on EX200."
+  },
+  {
+    id: "fs13",
+    domain: "filesystems",
+    type: "mcq",
+    prompt: "After running 'chmod 2770 /common/shared', you see 'drwxrws---' vs 'drwxrwS---' (capital S). What does capital 'S' mean?",
+    options: [
+      "SGID is set, but group execute (x) is MISSING — members won't be able to cd into the directory!",
+      "Sticky bit is also enabled",
+      "SELinux is enforcing on the directory",
+      "It means superuser-only access"
+    ],
+    answer: 0,
+    hint: "Lowercase 's' = SGID + x; uppercase 'S' = SGID without x.",
+    explanation: "Always verify lowercase 's' ('drwxrws---') on collaborative directories so group members can actually traverse/cd into the folder."
+  },
+
+  // =========================================================================
+  // DOMAIN 5: OPERATE RUNNING SYSTEMS (50% Baseline — 12 questions)
+  // =========================================================================
+  {
+    id: "r1",
+    domain: "running",
+    type: "dnd-order",
+    prompt: "Put the RHEL 9.3 root password reset steps (for node2) in the exact right order:",
+    items: [
+      "Reboot node2, press 'e' at the GRUB menu, append 'rd.break' to the 'linux' line, press Ctrl+x",
+      "Remount sysroot read-write: mount -o remount,rw /sysroot",
+      "Switch root into the OS: chroot /sysroot",
+      "Change the root password: passwd root",
+      "Trigger SELinux relabel on boot: touch /.autorelabel",
+      "Type 'exit' twice and wait for automatic relabel + reboot, then test root login"
+    ],
+    hint: "GRUB rd.break -> remount rw -> chroot -> passwd -> .autorelabel -> exit twice.",
+    explanation: "Forgetting 'touch /.autorelabel' leaves /etc/shadow with an invalid SELinux label (unlabeled_t), locking root OUT after reboot!"
+  },
+  {
+    id: "r2",
+    domain: "running",
+    type: "fib",
+    prompt: "Inside the rd.break emergency shell, remount /sysroot read-write and chroot into it:",
+    template: "switch_root:/# mount -o ______ /sysroot && ______ /sysroot",
+    blanks: [
+      { accept: ["remount,rw", "rw,remount"], placeholder: "mount options" },
+      { accept: ["chroot"], placeholder: "switch root cmd" }
+    ],
+    hint: "Remount with rw, then change root directory.",
+    explanation: "'mount -o remount,rw /sysroot' makes the real root filesystem writable, and 'chroot /sysroot' lets you run 'passwd root'."
+  },
+  {
+    id: "r3",
+    domain: "running",
+    type: "mcq",
+    prompt: "You reset node2's root password using rd.break, ran 'passwd root', and typed 'exit' twice — but after reboot, root login STILL fails even with the right password! What did you forget?",
+    options: [
+      "touch /.autorelabel (SELinux blocked login because /etc/shadow lost its shadow_t context)",
+      "systemctl restart sshd",
+      "grub2-mkconfig",
+      "passwd -u root"
+    ],
+    answer: 0,
+    hint: "What happens to /etc/shadow's SELinux context when edited while SELinux isn't loaded?",
+    explanation: "In rd.break, SELinux policy is not active yet, so rewriting /etc/shadow strips its 'shadow_t' label. 'touch /.autorelabel' fixes all labels automatically on the next boot."
+  },
+  {
+    id: "r4",
+    domain: "running",
+    type: "dnd-order",
+    prompt: "Put the steps to apply the recommended tuned profile persistently in order:",
+    items: [
+      "Ensure tuned is installed and running: dnf install -y tuned && systemctl enable --now tuned",
+      "Check the system's recommended profile: tuned-adm recommend",
+      "Activate the recommended profile: tuned-adm profile virtual-guest",
+      "Verify it is active: tuned-adm active"
+    ],
+    hint: "Install/enable service -> recommend -> apply profile -> verify active.",
+    explanation: "Make sure tuned.service is enabled AND active, and always run 'tuned-adm recommend' rather than guessing the profile name."
+  },
+  {
+    id: "r5",
+    domain: "running",
+    type: "fib",
+    prompt: "Check the recommended tuned profile and then set 'virtual-guest' as the active profile:",
+    template: "[root@node2 ~]# tuned-adm ______ && tuned-adm ______ virtual-guest",
+    blanks: [
+      { accept: ["recommend"], placeholder: "check recommended" },
+      { accept: ["profile"], placeholder: "set profile" }
+    ],
+    hint: "Two tuned-adm subcommands: recommend and profile.",
+    explanation: "Pro tip: you can combine them cleanly as 'tuned-adm profile $(tuned-adm recommend)' and verify with 'tuned-adm active'."
+  },
+  {
+    id: "r6",
+    domain: "running",
+    type: "dnd-order",
+    prompt: "Put the steps to make systemd-journald logs persist across reboots in order:",
+    items: [
+      "Create the persistent journal directory: mkdir -p /var/log/journal",
+      "Set ownership: chown root:systemd-journal /var/log/journal",
+      "Set SGID permissions: chmod 2755 /var/log/journal",
+      "Restart journald (or run systemd-tmpfiles --create --prefix /var/log/journal): systemctl restart systemd-journald",
+      "Verify log files exist under /var/log/journal/ and persist after reboot (journalctl --list-boots)"
+    ],
+    hint: "Create /var/log/journal -> group systemd-journal -> 2755 -> restart systemd-journald.",
+    explanation: "By default, Storage=auto in /etc/systemd/journald.conf writes persistent logs as soon as /var/log/journal exists with proper ownership/permissions (or set Storage=persistent in journald.conf and restart systemd-journald)."
+  },
+  {
+    id: "r7",
+    domain: "running",
+    type: "fib",
+    prompt: "Set the system's default boot target to non-graphical multi-user mode:",
+    template: "[root@node1 ~]# systemctl ______ ______",
+    blanks: [
+      { accept: ["set-default"], placeholder: "subcommand" },
+      { accept: ["multi-user.target", "multi-user"], placeholder: "target" }
+    ],
+    hint: "systemctl set-default <target> (verify with systemctl get-default).",
+    explanation: "'systemctl set-default multi-user.target' configures text-mode boot; 'graphical.target' configures GUI boot."
+  },
+  {
+    id: "r8",
+    domain: "running",
+    type: "mcq",
+    prompt: "Which command shows all systemd units that failed to start during boot?",
+    options: [
+      "systemctl --failed",
+      "systemctl list-errors",
+      "journalctl --units-failed",
+      "service --status-all"
+    ],
+    answer: 0,
+    hint: "Simple systemctl flag for failed units.",
+    explanation: "'systemctl --failed' is a great sanity check after rebooting both VMs at the end of the exam!"
+  },
+  {
+    id: "r9",
+    domain: "running",
+    type: "fib",
+    prompt: "Change the scheduling priority (nice value) of running process PID 2450 to -5:",
+    template: "[root@node1 ~]# ______ -n -5 -p 2450",
+    blanks: [
+      { accept: ["renice"], placeholder: "command" }
+    ],
+    hint: "'nice' launches a new process; 'renice' adjusts an already running PID.",
+    explanation: "'renice -n -5 -p 2450' increases priority (lower nice value = higher priority; range is -20 to 19, only root can set negative values)."
+  },
+  {
+    id: "r10",
+    domain: "running",
+    type: "dnd-match",
+    prompt: "Match each 'Operate running systems' command to its purpose:",
+    pairs: [
+      { left: "touch /.autorelabel", right: "Fixes SELinux labels on boot after rd.break" },
+      { left: "tuned-adm active", right: "Displays the currently applied performance profile" },
+      { left: "journalctl -p err -b", right: "Shows error-level logs from the current boot" },
+      { left: "systemctl isolate multi-user.target", right: "Immediately switches target without rebooting" },
+      { left: "pkill -u harry", right: "Terminates all processes owned by user harry" }
+    ],
+    hint: "isolate = live switch; set-default = boot default.",
+    explanation: "Mastering these 5 commands covers boot troubleshooting, tuning, logging, targets, and process control."
+  },
+  {
+    id: "r11",
+    domain: "running",
+    type: "mcq",
+    prompt: "Why is rebooting BOTH node1 and node2 in the final 15 minutes of the RHCSA exam critical?",
+    options: [
+      "Red Hat's automated grader reboots both VMs before scoring — rebooting yourself catches bad /etc/fstab entries, missing 'enable' flags, missing linger, and broken root passwords while you can still fix them",
+      "DNF repositories only activate after a reboot",
+      "Cron jobs never run until the VM is rebooted",
+      "It is not needed if you ran systemctl status"
+    ],
+    answer: 0,
+    hint: "Everything on EX200 must survive a reboot!",
+    explanation: "A single typo in /etc/fstab or missing 'loginctl enable-linger' can wipe out 30–60 points on reboot. Always leave 15 minutes to reboot both nodes and verify."
+  },
+  {
+    id: "r12",
+    domain: "running",
+    type: "mcq",
+    prompt: "If you see 'console=ttyS0' on the GRUB linux line and your VM console goes blank after adding 'rd.break', what should you do?",
+    options: [
+      "Remove the 'console=...' parameters from the GRUB linux line (or keep only console=tty0) before pressing Ctrl+x",
+      "Press Alt+F9",
+      "Add nomodeset=0",
+      "Boot into rescue kernel without rd.break"
+    ],
+    answer: 0,
+    hint: "Serial console redirects can hide the emergency prompt from the graphical VM screen.",
+    explanation: "Removing conflicting 'console=' entries from the temporary GRUB edit ensures the rd.break prompt appears on your visible console."
+  },
+
+  // =========================================================================
+  // DOMAIN 6: DEPLOY, CONFIGURE AND MAINTAIN SYSTEMS (71% Baseline — 10 questions)
+  // =========================================================================
+  {
+    id: "d1",
+    domain: "deploy",
+    type: "dnd-order",
+    prompt: "Put the steps to configure a local BaseOS + AppStream DNF repository on a node in order:",
+    items: [
+      "Create /etc/yum.repos.d/exam.repo",
+      "Define [BaseOS] with name, baseurl, enabled=1, gpgcheck=0",
+      "Define [AppStream] with name, baseurl, enabled=1, gpgcheck=0",
+      "Run dnf clean all && dnf repolist to confirm both repos show packages",
+      "Test installing a package (or dnf makecache) — and repeat on node2!"
+    ],
+    hint: "Remember BOTH BaseOS and AppStream, and BOTH node1 and node2!",
+    explanation: "A classic reason for losing ~15% on Deploy & Maintain is configuring DNF repos on node1 and forgetting node2 (or mistyping baseurl)."
+  },
+  {
+    id: "d2",
+    domain: "deploy",
+    type: "fib",
+    prompt: "Complete the /etc/chrony.conf line to sync time with 'classroom.example.com' with fast initial sync:",
+    template: "______ classroom.example.com ______",
+    blanks: [
+      { accept: ["server", "pool"], placeholder: "directive" },
+      { accept: ["iburst"], placeholder: "fast sync option" }
+    ],
+    hint: "Directive for a single NTP server + fast initial burst option.",
+    explanation: "Add 'server classroom.example.com iburst' (comment out unreachable default pools), enable & restart chronyd, and verify 'chronyc sources -v' shows '^*'."
+  },
+  {
+    id: "d3",
+    domain: "deploy",
+    type: "mcq",
+    prompt: "After configuring /etc/chrony.conf and restarting chronyd, 'chronyc sources -v' shows '^? classroom.example.com' instead of '^*'. What does '^?' mean?",
+    options: [
+      "Unreachable / not synchronized yet (check DNS, firewall, typo in hostname, or wait a few seconds and recheck)",
+      "Fully synchronized as the primary NTP source",
+      "Configured as a backup stratum 1 peer",
+      "Chrony is disabled"
+    ],
+    answer: 0,
+    hint: "'^*' = currently synced primary source; '^?' = unreachable/unknown.",
+    explanation: "Always verify 'chronyc sources -v' shows '^*' (synced) or '^+' (combined). If it stays '^?', check the hostname spelling in /etc/chrony.conf and network connectivity."
+  },
+  {
+    id: "d4",
+    domain: "deploy",
+    type: "fib",
+    prompt: "Open user 'harry's crontab for editing and schedule '/bin/echo \"hello\"' daily at 14:23:",
+    template: "[root@node1 ~]# crontab ______ harry -e\n# Entry:\n______ ______ * * * /bin/echo \"hello\"",
+    blanks: [
+      { accept: ["-u"], placeholder: "user flag" },
+      { accept: ["23"], placeholder: "minute" },
+      { accept: ["14"], placeholder: "hour" }
+    ],
+    hint: "Cron order is: MIN HOUR DOM MON DOW command.",
+    explanation: "23 14 * * * runs at 14:23 every day. Always verify with 'crontab -l -u harry' and check 'systemctl is-active crond'."
+  },
+  {
+    id: "d5",
+    domain: "deploy",
+    type: "fib",
+    prompt: "Write the cron schedule fields to run 'logger \"EX200 Testing\"' every 3 minutes:",
+    template: "______ * * * * logger \"EX200 Testing\"",
+    blanks: [
+      { accept: ["*/3"], placeholder: "every 3 min" }
+    ],
+    hint: "Step syntax uses a slash: */N.",
+    explanation: "'*/3 * * * *' runs every 3 minutes. Verify it actually fired in /var/log/messages or 'journalctl -t root' / 'journalctl | grep EX200'!"
+  },
+  {
+    id: "d6",
+    domain: "deploy",
+    type: "mcq",
+    prompt: "Where do you edit /etc/yum.repos.d/*.repo files if the exam says 'use BaseOS and AppStream from http://classroom.example.com/...'?",
+    options: [
+      "On BOTH node1 and node2 (check the instructions for both nodes!)",
+      "Only on node1 — node2 inherits repos automatically",
+      "Only inside /etc/dnf/dnf.conf",
+      "Using subscription-manager register"
+    ],
+    answer: 0,
+    hint: "Both exam VMs need working repos to install packages like tuned, dosfstools, autofs, or chrony.",
+    explanation: "Both node1 and node2 typically have a repository question. Verify 'dnf repolist' returns non-zero package counts on both nodes."
+  },
+  {
+    id: "d7",
+    domain: "deploy",
+    type: "fib",
+    prompt: "Find which DNF package provides the 'semanage' command:",
+    template: "[root@node1 ~]# dnf ______ \"*/semanage\"",
+    blanks: [
+      { accept: ["provides", "whatprovides"], placeholder: "subcommand" }
+    ],
+    hint: "Also known as whatprovides.",
+    explanation: "'dnf provides \"*/semanage\"' finds 'policycoreutils-python-utils'. Works for ANY missing exam command (mkfs.vfat, showmount, semanage, etc.)!"
+  },
+  {
+    id: "d8",
+    domain: "deploy",
+    type: "dnd-match",
+    prompt: "Match each deployment/maintenance command to its function:",
+    pairs: [
+      { left: "chronyc sources -v", right: "Verifies NTP server synchronization status" },
+      { left: "timedatectl set-timezone ...", right: "Changes system timezone persistently" },
+      { left: "crontab -l -u harry", right: "Lists scheduled cron jobs for user harry" },
+      { left: "dnf group list", right: "Lists available package groups" },
+      { left: "systemctl enable --now crond", right: "Starts crond now and enables it at boot" }
+    ],
+    hint: "Match time, cron, packages, and services.",
+    explanation: "These verification commands ensure you never leave a service unstarted or a repo/NTP config half-done."
+  },
+  {
+    id: "d9",
+    domain: "deploy",
+    type: "mcq",
+    prompt: "Which file restricts which non-root users are allowed to create cron jobs if present?",
+    options: [
+      "/etc/cron.allow (if it exists, ONLY listed users can use crontab) and /etc/cron.deny",
+      "/etc/crontab.users",
+      "/etc/security/cron.conf",
+      "/var/spool/cron/deny"
+    ],
+    answer: 0,
+    hint: "allow takes precedence over deny.",
+    explanation: "If /etc/cron.allow exists, only users listed inside it can run crontab. Otherwise, users in /etc/cron.deny are blocked."
+  },
+  {
+    id: "d10",
+    domain: "deploy",
+    type: "mcq",
+    prompt: "How do you schedule a one-time task to run at 16:00 today?",
+    options: [
+      "Enable atd (systemctl enable --now atd) and run 'at 16:00'",
+      "Use crontab -1 16:00",
+      "Use systemd-once 16:00",
+      "Add it to /etc/cron.daily"
+    ],
+    answer: 0,
+    hint: "One-time scheduling daemon is 'atd'.",
+    explanation: "Install/enable 'at' ('systemctl enable --now atd'), schedule with 'at 16:00', finish with Ctrl+D, and check the queue with 'atq'."
+  },
+
+  // =========================================================================
+  // DOMAIN 7: UNDERSTAND AND USE ESSENTIAL TOOLS (80% Baseline — 10 questions)
+  // =========================================================================
+  {
+    id: "t1",
+    domain: "tools",
+    type: "dnd-match",
+    prompt: "Match each 'tar' flag combination to its archive compression format:",
+    pairs: [
+      { left: "tar -czf archive.tar.gz /dir", right: "Create gzip-compressed tar archive" },
+      { left: "tar -cjf archive.tar.bz2 /dir", right: "Create bzip2-compressed tar archive" },
+      { left: "tar -cJf archive.tar.xz /dir", right: "Create xz-compressed tar archive" },
+      { left: "tar -tf archive.tar.gz", right: "List contents without extracting" },
+      { left: "tar -xf archive.tar.gz -C /tmp", right: "Extract archive into /tmp directory" }
+    ],
+    hint: "z=gzip, j=bzip2, J=xz, t=list, x=extract.",
+    explanation: "Always double-check the exact filename requested AND verify compression type with 'file /root/archive...'!"
+  },
+  {
+    id: "t2",
+    domain: "tools",
+    type: "fib",
+    prompt: "Create a bzip2-compressed tar archive named '/root/backup.tar.bz2' containing '/usr/local':",
+    template: "[root@node1 ~]# tar ______ /root/backup.tar.bz2 /usr/local",
+    blanks: [
+      { accept: ["-cjf", "-jcf", "-cjvf", "-jcvf", "cjf", "--bzip2 -cf"], placeholder: "tar flags" }
+    ],
+    hint: "-c (create), -j (bzip2), -f (file).",
+    explanation: "'tar -cjf /root/backup.tar.bz2 /usr/local' creates a bzip2 tar archive. Verify with 'file /root/backup.tar.bz2' -> bzip2 compressed data."
+  },
+  {
+    id: "t3",
+    domain: "tools",
+    type: "fib",
+    prompt: "Find all regular files owned by user 'sarah' across the system and copy them (preserving attributes) to '/root/find.user':",
+    template: "[root@node1 ~]# mkdir -p /root/find.user && find / ______ sarah -type f ______ cp -a {} /root/find.user/ \\;",
+    blanks: [
+      { accept: ["-user"], placeholder: "owner flag" },
+      { accept: ["-exec"], placeholder: "action flag" }
+    ],
+    hint: "-user <name> and -exec <cmd> {} ... \\;",
+    explanation: "Using '-type f' prevents copying whole directories like /home/sarah, and 'cp -a' preserves ownership, permissions, and timestamps."
+  },
+  {
+    id: "t4",
+    domain: "tools",
+    type: "mcq",
+    prompt: "User 'natasha' must get default permissions '-r--r-----' (440) on new files and 'dr-xr-x---' (550) on new directories. What umask do you add to ~natasha/.bashrc?",
+    options: [
+      "umask 0227",
+      "umask 0027",
+      "umask 0440",
+      "umask 0077"
+    ],
+    answer: 0,
+    hint: "Subtract desired directory perms from 777: 777 - 550 = ?",
+    explanation: "777 - 550 = 227 -> umask 0227! Check files: 666 & ~227 = 440 (-r--r-----). Check dirs: 777 & ~227 = 550 (dr-xr-x---). Always test with 'su - natasha' -> touch & mkdir!"
+  },
+  {
+    id: "t5",
+    domain: "tools",
+    type: "dnd-match",
+    prompt: "Match each 'umask' value to the default file & directory permissions it produces:",
+    pairs: [
+      { left: "umask 0022", right: "Files: 644 (-rw-r--r--) | Dirs: 755 (drwxr-xr-x)" },
+      { left: "umask 0027", right: "Files: 640 (-rw-r-----) | Dirs: 750 (drwxr-x---)" },
+      { left: "umask 0077", right: "Files: 600 (-rw-------) | Dirs: 700 (drwx------)" },
+      { left: "umask 0227", right: "Files: 440 (-r--r-----) | Dirs: 550 (dr-xr-x---)" }
+    ],
+    hint: "Dirs = 777 - umask; Files = 666 masked by ~umask (never auto-executable).",
+    explanation: "Put the user's custom umask at the bottom of ~/.bashrc so it applies to both login and non-login shells."
+  },
+  {
+    id: "t6",
+    domain: "tools",
+    type: "fib",
+    prompt: "Save all lines in '/usr/share/xml/iso-codes/iso_639_3.xml' containing the string 'ng' (exact copies, no blank lines) into '/root/list':",
+    template: "[root@node1 ~]# ______ ng /usr/share/xml/iso-codes/iso_639_3.xml ______ /root/list",
+    blanks: [
+      { accept: ["grep"], placeholder: "search command" },
+      { accept: [">"], placeholder: "redirect" }
+    ],
+    hint: "Simple grep redirected with >.",
+    explanation: "'grep ng /usr/share/xml/iso-codes/iso_639_3.xml > /root/list' preserves exact original lines and order with zero blank lines."
+  },
+  {
+    id: "t7",
+    domain: "tools",
+    type: "mcq",
+    prompt: "What is the key difference between a symbolic link ('ln -s') and a hard link ('ln')?",
+    options: [
+      "Hard links share the same inode, only work on files within the same filesystem, and survive if the original filename is deleted; symlinks can cross filesystems and link directories",
+      "Hard links can point to directories across partitions",
+      "Deleting the original file deletes all hard links to it",
+      "Symbolic links share the same inode as the target"
+    ],
+    answer: 0,
+    hint: "Remember: hard links = same inode, same filesystem, files only.",
+    explanation: "Verify links with 'ls -li': hard links display identical inode numbers, while symlinks show 'l' and '-> target'."
+  },
+  {
+    id: "t8",
+    domain: "tools",
+    type: "fib",
+    prompt: "Create a symbolic link at '/local' pointing to '/usr/local':",
+    template: "[root@node1 ~]# ln ______ /usr/local /local",
+    blanks: [
+      { accept: ["-s", "--symbolic"], placeholder: "symlink flag" }
+    ],
+    hint: "Remember order: ln -s <TARGET> <LINK_NAME>.",
+    explanation: "'ln -s /usr/local /local' creates symlink /local -> /usr/local."
+  },
+  {
+    id: "t9",
+    domain: "tools",
+    type: "mcq",
+    prompt: "Which redirection operator redirects BOTH stdout and stderr into the same file '/tmp/out.log'?",
+    options: [
+      "&> /tmp/out.log (or > /tmp/out.log 2>&1)",
+      "2> /tmp/out.log",
+      "1> /tmp/out.log",
+      "| /tmp/out.log"
+    ],
+    answer: 0,
+    hint: "Ampersand + > captures fd 1 and fd 2 together.",
+    explanation: "'&> file' (Bash shorthand for '> file 2>&1') sends both stdout and stderr to the file."
+  },
+  {
+    id: "t10",
+    domain: "tools",
+    type: "mcq",
+    prompt: "You ran 'tar -czf /root/archive.tar.gz /usr/local'. What is the quickest way to verify it is genuinely gzip-compressed and non-empty?",
+    options: [
+      "file /root/archive.tar.gz && tar -tf /root/archive.tar.gz | head",
+      "cat /root/archive.tar.gz",
+      "ls -d /usr/local",
+      "gzip -t /usr/local"
+    ],
+    answer: 0,
+    hint: "'file' checks the magic bytes; 'tar -tf' lists members.",
+    explanation: "Always run 'file <archive>' to verify compression (gzip / bzip2 / XZ) — it catches wrong flags like forgetting -z or -j instantly!"
+  },
+
+  // =========================================================================
+  // DOMAIN 8: MANAGE BASIC NETWORKING (100% Baseline — 8 questions)
+  // =========================================================================
+  {
+    id: "n1",
+    domain: "networking",
+    type: "dnd-order",
+    prompt: "Put the steps to configure static IPv4 networking and hostname with nmcli in order:",
+    items: [
+      "Identify the active connection name: nmcli connection show",
+      "Set static IP/mask, gateway, DNS, and manual method: nmcli con mod <con> ipv4.addresses 172.25.250.11/24 ipv4.gateway 172.25.250.254 ipv4.dns 172.25.250.254 ipv4.method manual connection.autoconnect yes",
+      "Activate the updated connection: nmcli connection up <con>",
+      "Set static hostname: hostnamectl set-hostname serverb.lab.example.com",
+      "Verify with ip -br a, ip route, cat /etc/resolv.conf, and ping"
+    ],
+    hint: "Inspect -> modify (including ipv4.method manual!) -> con up -> hostnamectl -> verify.",
+    explanation: "You already score 100% here! Keep verifying 'ipv4.method manual' and 'connection.autoconnect yes' so DHCP never overwrites your static IP on reboot."
+  },
+  {
+    id: "n2",
+    domain: "networking",
+    type: "fib",
+    prompt: "Switch nmcli connection 'eth0' from DHCP to static manual IPv4 and bring it up:",
+    template: "[root@node1 ~]# nmcli con mod eth0 ipv4.method ______ && nmcli con ______ eth0",
+    blanks: [
+      { accept: ["manual"], placeholder: "static method" },
+      { accept: ["up"], placeholder: "activate" }
+    ],
+    hint: "Static IPv4 method in nmcli is 'manual'.",
+    explanation: "Setting ipv4.addresses alone without 'ipv4.method manual' leaves DHCP active!"
+  },
+  {
+    id: "n3",
+    domain: "networking",
+    type: "fib",
+    prompt: "Persistently set the system hostname to 'node1.domain250.example.com':",
+    template: "[root@node1 ~]# ______ ______ node1.domain250.example.com",
+    blanks: [
+      { accept: ["hostnamectl"], placeholder: "command" },
+      { accept: ["set-hostname", "hostname"], placeholder: "subcommand" }
+    ],
+    hint: "hostnamectl writes /etc/hostname cleanly.",
+    explanation: "'hostnamectl set-hostname node1.domain250.example.com' updates both runtime and persistent /etc/hostname."
+  },
+  {
+    id: "n4",
+    domain: "networking",
+    type: "mcq",
+    prompt: "Which command shows all listening TCP and UDP sockets along with the process names listening on them?",
+    options: [
+      "ss -tulnp",
+      "ip -br a",
+      "nmcli dev status",
+      "ping -l"
+    ],
+    answer: 0,
+    hint: "t=TCP, u=UDP, l=listening, n=numeric, p=process.",
+    explanation: "'ss -tulnp' immediately tells you if httpd is actually listening on port 82 or sshd on port 22."
+  },
+  {
+    id: "n5",
+    domain: "networking",
+    type: "dnd-match",
+    prompt: "Match each networking command to what it checks:",
+    pairs: [
+      { left: "ip -br a", right: "Compact view of interfaces and IP addresses" },
+      { left: "ip route", right: "Displays default gateway and routing table" },
+      { left: "ss -tulnp", right: "Shows listening TCP/UDP ports and PIDs" },
+      { left: "nmcli con show --active", right: "Shows currently active NetworkManager profiles" }
+    ],
+    hint: "ip = addresses/routes, ss = sockets, nmcli = profiles.",
+    explanation: "Quick 5-second verification commands after any network change or reboot."
+  },
+  {
+    id: "n6",
+    domain: "networking",
+    type: "mcq",
+    prompt: "How do you ADD a second IPv4 address to an existing nmcli connection 'eth0' without replacing the first one?",
+    options: [
+      "nmcli con mod eth0 +ipv4.addresses 10.0.0.5/24",
+      "nmcli con mod eth0 ipv4.addresses 10.0.0.5/24",
+      "nmcli con add eth0 10.0.0.5/24",
+      "ip addr replace 10.0.0.5/24 dev eth0"
+    ],
+    answer: 0,
+    hint: "Notice the '+' prefix before the property name!",
+    explanation: "Using '+ipv4.addresses' appends an address; omitting '+' overwrites the existing IP."
+  },
+  {
+    id: "n7",
+    domain: "networking",
+    type: "mcq",
+    prompt: "Where does NetworkManager store connection profile keyfiles on RHEL 9.3?",
+    options: [
+      "/etc/NetworkManager/system-connections/",
+      "/etc/sysconfig/network-scripts/",
+      "/etc/netplan/",
+      "/etc/network/interfaces"
+    ],
+    answer: 0,
+    hint: "RHEL 9 replaced legacy ifcfg files with keyfiles.",
+    explanation: "RHEL 9 uses INI-style keyfiles in /etc/NetworkManager/system-connections/ (managed cleanly via nmcli)."
+  },
+  {
+    id: "n8",
+    domain: "networking",
+    type: "mcq",
+    prompt: "What CIDR prefix corresponds to subnet mask 255.255.255.0?",
+    options: [
+      "/24",
+      "/16",
+      "/8",
+      "/32"
+    ],
+    answer: 0,
+    hint: "3 octets × 8 bits = 24.",
+    explanation: "255.255.255.0 = /24 (24 network bits)."
+  },
+
+  // =========================================================================
+  // DOMAIN 9: MANAGE USERS AND GROUPS (100% Baseline — 8 questions)
+  // =========================================================================
+  {
+    id: "u1",
+    domain: "users",
+    type: "fib",
+    prompt: "Create user 'sarah' with no interactive login shell:",
+    template: "[root@node1 ~]# useradd ______ ______ sarah",
+    blanks: [
+      { accept: ["-s", "--shell"], placeholder: "shell flag" },
+      { accept: ["/sbin/nologin", "/usr/sbin/nologin"], placeholder: "nologin path" }
+    ],
+    hint: "-s sets the login shell to /sbin/nologin.",
+    explanation: "'useradd -s /sbin/nologin sarah' prevents interactive shell login. Verify with 'getent passwd sarah'."
+  },
+  {
+    id: "u2",
+    domain: "users",
+    type: "fib",
+    prompt: "Add existing user 'harry' to supplementary group 'admin' WITHOUT removing his other supplementary groups:",
+    template: "[root@node1 ~]# usermod ______ admin harry",
+    blanks: [
+      { accept: ["-aG", "-Ga", "-a -G"], placeholder: "append group flags" }
+    ],
+    hint: "Always pair -a (append) with -G (supplementary groups) for usermod!",
+    explanation: "'usermod -aG admin harry' appends 'admin'. Omitting '-a' wipes out existing supplementary groups!"
+  },
+  {
+    id: "u3",
+    domain: "users",
+    type: "fib",
+    prompt: "Create user 'alies' with specific UID 1326:",
+    template: "[root@node1 ~]# useradd ______ 1326 alies",
+    blanks: [
+      { accept: ["-u", "--uid"], placeholder: "UID flag" }
+    ],
+    hint: "-u sets the numeric UID.",
+    explanation: "'useradd -u 1326 alies' creates the user with UID 1326. Verify with 'id alies'."
+  },
+  {
+    id: "u4",
+    domain: "users",
+    type: "mcq",
+    prompt: "Which file controls the default maximum password age (PASS_MAX_DAYS) for all NEW users created in the future?",
+    options: [
+      "/etc/login.defs",
+      "/etc/shadow",
+      "/etc/default/useradd",
+      "/etc/passwd"
+    ],
+    answer: 0,
+    hint: "Contains PASS_MAX_DAYS, PASS_MIN_DAYS, PASS_WARN_AGE.",
+    explanation: "Edit PASS_MAX_DAYS in /etc/login.defs for future users; use 'chage -M <days> <user>' for existing users."
+  },
+  {
+    id: "u5",
+    domain: "users",
+    type: "fib",
+    prompt: "Grant all members of group 'admin' passwordless sudo privileges inside '/etc/sudoers.d/admin' (edited via visudo -f):",
+    template: "______ ALL=(ALL) ______ ALL",
+    blanks: [
+      { accept: ["%admin"], placeholder: "group syntax" },
+      { accept: ["NOPASSWD:"], placeholder: "no-password tag" }
+    ],
+    hint: "Groups start with '%', and NOPASSWD ends with a colon.",
+    explanation: "'%admin ALL=(ALL) NOPASSWD: ALL' — always edit with 'visudo -f /etc/sudoers.d/admin' and verify with 'su - <member> -c \"sudo -l\"'."
+  },
+  {
+    id: "u6",
+    domain: "users",
+    type: "dnd-match",
+    prompt: "Match each user/group management command to what it does:",
+    pairs: [
+      { left: "useradd -G sysmgrs harry", right: "Creates harry with sysmgrs as a secondary group" },
+      { left: "chage -M 30 harry", right: "Sets max password age to 30 days for existing user" },
+      { left: "chage -E 2027-01-01 harry", right: "Sets account expiration date for harry" },
+      { left: "usermod -L harry", right: "Locks harry's password" },
+      { left: "visudo -c", right: "Checks sudoers and /etc/sudoers.d/ syntax" }
+    ],
+    hint: "chage manages aging/expiry; -L locks; visudo -c validates syntax.",
+    explanation: "You already have 100% in Users & Groups — keep using 'id <user>' and 'chage -l <user>' to double-check every account."
+  },
+  {
+    id: "u7",
+    domain: "users",
+    type: "mcq",
+    prompt: "How do you set password 'redhat' for user 'harry' non-interactively in one line?",
+    options: [
+      "echo 'redhat' | passwd --stdin harry",
+      "passwd -p redhat harry",
+      "usermod --pass redhat harry",
+      "chpasswd -s redhat harry"
+    ],
+    answer: 0,
+    hint: "RHEL's passwd command supports --stdin.",
+    explanation: "'echo redhat | passwd --stdin harry' is fast and avoids typing mistakes when setting passwords for multiple exam users."
+  },
+  {
+    id: "u8",
+    domain: "users",
+    type: "mcq",
+    prompt: "Why should you always use 'visudo -f /etc/sudoers.d/exam' instead of editing /etc/sudoers directly with vim?",
+    options: [
+      "visudo validates syntax before saving so a typo cannot break sudo across the entire system",
+      "vim cannot open /etc/sudoers.d/",
+      "sudo ignores files not created by visudo",
+      "visudo automatically restarts sshd"
+    ],
+    answer: 0,
+    hint: "A syntax error in sudoers breaks sudo for everyone.",
+    explanation: "Always use 'visudo -f /etc/sudoers.d/<file>' (or run 'visudo -c' after) and test with 'su - <user>' -> 'sudo -l'."
+  },
+
+  // =========================================================================
+  // DOMAIN 10: MANAGE SECURITY (100% Baseline — 8 questions)
+  // =========================================================================
+  {
+    id: "sec1",
+    domain: "security",
+    type: "dnd-order",
+    prompt: "Put the steps to fix an Apache (httpd) server failing to bind on non-standard port 82 with SELinux Enforcing and firewalld running:",
+    items: [
+      "Confirm SELinux is Enforcing (getenforce) and inspect httpd error (systemctl status httpd)",
+      "Allow port 82/tcp in SELinux: semanage port -a -t http_port_t -p tcp 82",
+      "Restore SELinux file contexts on web content if needed: restorecon -Rv /var/www/html",
+      "Enable and restart Apache: systemctl enable --now httpd && systemctl restart httpd",
+      "Open port 82/tcp permanently in firewalld: firewall-cmd --permanent --add-port=82/tcp && firewall-cmd --reload",
+      "Verify with curl http://node1.example.com:82"
+    ],
+    hint: "SELinux port label -> restorecon -> restart httpd -> firewalld permanent + reload -> curl test.",
+    explanation: "Awesome jump from 0% to 100% on Security! Never forget 'firewall-cmd --reload' after '--permanent' and 'restorecon -Rv /var/www/html' if files were moved in with wrong contexts."
+  },
+  {
+    id: "sec2",
+    domain: "security",
+    type: "fib",
+    prompt: "Allow Apache (http_port_t) to bind to TCP port 82 in SELinux policy:",
+    template: "[root@node1 ~]# semanage port -a -t ______ -p ______ 82",
+    blanks: [
+      { accept: ["http_port_t"], placeholder: "SELinux port type" },
+      { accept: ["tcp"], placeholder: "protocol" }
+    ],
+    hint: "Check existing labels with: semanage port -l | grep http",
+    explanation: "'semanage port -a -t http_port_t -p tcp 82' persistently labels TCP port 82 for HTTP services."
+  },
+  {
+    id: "sec3",
+    domain: "security",
+    type: "fib",
+    prompt: "Permanently open TCP port 82 in firewalld and apply it immediately:",
+    template: "[root@node1 ~]# firewall-cmd ______ --add-port=82/tcp && firewall-cmd ______",
+    blanks: [
+      { accept: ["--permanent"], placeholder: "persist flag" },
+      { accept: ["--reload"], placeholder: "apply flag" }
+    ],
+    hint: "--permanent writes to disk; --reload activates it now.",
+    explanation: "Always verify with 'firewall-cmd --list-all' and test with 'curl' from both local and remote if possible."
+  },
+  {
+    id: "sec4",
+    domain: "security",
+    type: "dnd-match",
+    prompt: "Match each SELinux / Firewall command to what it does:",
+    pairs: [
+      { left: "semanage fcontext -a -t httpd_sys_content_t '/web(/.*)?'", right: "Registers persistent SELinux file context rule for /web" },
+      { left: "restorecon -Rv /web", right: "Applies SELinux fcontext rules to existing files on disk" },
+      { left: "setsebool -P httpd_enable_homedirs on", right: "Persistently enables an SELinux boolean" },
+      { left: "getenforce", right: "Displays current SELinux mode (Enforcing/Permissive/Disabled)" },
+      { left: "ls -Z /var/www/html", right: "Shows SELinux security contexts of files" }
+    ],
+    hint: "semanage fcontext sets policy; restorecon applies it; setsebool -P persists booleans.",
+    explanation: "Remember: 'semanage fcontext' alone does NOT relabel files until you run 'restorecon -Rv <path>'!"
+  },
+  {
+    id: "sec5",
+    domain: "security",
+    type: "mcq",
+    prompt: "A file in /var/www/html/index.html was moved from /root/ and returns HTTP 403 Forbidden even though httpd is running on port 82. Why?",
+    options: [
+      "mv preserved its 'admin_home_t' SELinux label instead of 'httpd_sys_content_t' — run 'restorecon -Rv /var/www/html'",
+      "index.html must be executable (755)",
+      "firewalld blocks index.html",
+      "Apache requires files to be owned by root:wheel"
+    ],
+    answer: 0,
+    hint: "'mv' preserves source SELinux context; 'cp' inherits target directory context!",
+    explanation: "Check with 'ls -Z /var/www/html'. If any file has 'admin_home_t' or 'user_home_t', 'restorecon -Rv /var/www/html' fixes it in 1 second!"
+  },
+  {
+    id: "sec6",
+    domain: "security",
+    type: "mcq",
+    prompt: "Where do you ensure SELinux boots persistently in Enforcing mode?",
+    options: [
+      "Set SELINUX=enforcing in /etc/selinux/config",
+      "Run setenforce 1 (that alone is persistent)",
+      "Edit /etc/sysconfig/firewalld",
+      "Run semanage mode enforcing"
+    ],
+    answer: 0,
+    hint: "setenforce 1 is runtime only; which file persists across reboot?",
+    explanation: "Edit /etc/selinux/config -> SELINUX=enforcing (and run 'setenforce 1' if currently Permissive)."
+  },
+  {
+    id: "sec7",
+    domain: "security",
+    type: "fib",
+    prompt: "Persistently turn on the SELinux boolean 'httpd_can_network_connect':",
+    template: "[root@node1 ~]# ______ ______ httpd_can_network_connect on",
+    blanks: [
+      { accept: ["setsebool"], placeholder: "command" },
+      { accept: ["-P"], placeholder: "persistent flag" }
+    ],
+    hint: "Uppercase -P makes an SELinux boolean survive reboot.",
+    explanation: "'setsebool -P httpd_can_network_connect on' persists across reboots. Check with 'getsebool -a | grep httpd'."
+  },
+  {
+    id: "sec8",
+    domain: "security",
+    type: "mcq",
+    prompt: "How do you allow root SSH login with key-based authentication only (or configure SSH PermitRootLogin) cleanly on RHEL 9.3?",
+    options: [
+      "Add a drop-in file in /etc/ssh/sshd_config.d/ (or edit /etc/ssh/sshd_config), run 'sshd -t' to test syntax, then 'systemctl reload sshd'",
+      "Edit /etc/ssh/ssh_config",
+      "Run chmod 777 /root/.ssh",
+      "Restart NetworkManager"
+    ],
+    answer: 0,
+    hint: "sshd_config (server) vs ssh_config (client), and test with sshd -t!",
+    explanation: "Always run 'sshd -t' before reloading sshd so a config typo never locks you out of SSH."
+  }
+];
+
+  </script>
+  <script>
+// Calm, anti-overload Step-by-Step Rhythm Cards & Exam Rescue Cheat Sheets
+
+window.RHCSA_RHYTHMS = [
+  {
+    id: "rhythm-containers",
+    domain: "containers",
+    title: "Rootless Container as Systemd Service (5 Beats)",
+    badge: "0% → 100% PRIORITY",
+    badgeType: "critical",
+    steps: [
+      { label: "1. Host prep + linger (as root)", cmd: "mkdir -p /opt/files /opt/processed\nchown -R wallah:wallah /opt/files /opt/processed\nloginctl enable-linger wallah\nloginctl show-user wallah -p Linger" },
+      { label: "2. Real user session (NEVER su -)", cmd: "ssh wallah@localhost" },
+      { label: "3. Login, pull & run with :Z", cmd: "podman login <registry>\npodman pull <full-image>\npodman run -d --name ascii2pdf \\\n  -v /opt/files:/opt/incoming:Z \\\n  -v /opt/processed:/opt/outgoing:Z \\\n  <full-image>\npodman ps" },
+      { label: "4. Generate unit & remove manual container", cmd: "mkdir -p ~/.config/systemd/user\ncd ~/.config/systemd/user\npodman generate systemd --new --files --name ascii2pdf\npodman stop ascii2pdf && podman rm ascii2pdf" },
+      { label: "5. Reload, enable & REBOOT test", cmd: "systemctl --user daemon-reload\nsystemctl --user enable --now container-ascii2pdf.service\nsystemctl --user status container-ascii2pdf.service" }
+    ],
+    rescue: "Blank out? Run: podman generate systemd --help"
+  },
+  {
+    id: "rhythm-scripts",
+    domain: "scripts",
+    title: "Shell Script + find (4 Beats)",
+    badge: "0% → 100% PRIORITY",
+    badgeType: "critical",
+    steps: [
+      { label: "1. Line 1, Col 1 shebang (NO spaces!)", cmd: "#!/bin/bash" },
+      { label: "2. Exact find flags (k=lower, M/G=UPPER)", cmd: "# Save paths:\nfind /usr/share -type f -size -10M -perm /2000 > /root/mylocate\n\n# Or copy files:\nmkdir -p /root/data\nfind /etc -type f -size +30k -size -60k -exec cp -a {} /root/data/ \\;" },
+      { label: "3. Conditional / case pattern", cmd: "case \"$1\" in\n  redhat) echo \"fedora\" ;;\n  fedora) echo \"redhat\" ;;\n  *) echo \"Usage: $0 redhat|fedora\" >&2; exit 1 ;;\nesac" },
+      { label: "4. Make executable & RUN IT ONCE", cmd: "chmod 755 /usr/local/bin/myfind\nmyfind\ncat /root/mylocate" }
+    ],
+    rescue: "Blank out? Run: man find  →  type /-size or /-perm and press Enter!"
+  },
+  {
+    id: "rhythm-storage",
+    domain: "storage",
+    title: "Swap + LVM Creation & Resize (4 Beats)",
+    badge: "25% → 100% PRIORITY",
+    badgeType: "high",
+    steps: [
+      { label: "1. 512 MiB Swap (use fdisk +512M!)", cmd: "fdisk /dev/vdb   # n -> +512M -> t -> swap -> w\nudevadm settle\nmkswap /dev/vdb2\nblkid /dev/vdb2  # copy UUID -> /etc/fstab: UUID=... none swap defaults 0 0\nsystemctl daemon-reload && swapon -a && swapon --show" },
+      { label: "2. LVM with PE size & count (+headroom!)", cmd: "# 50 × 16M = 800M → make partition +900M!\nfdisk /dev/vdb   # n -> +900M -> t -> lvm -> w\nudevadm settle\npvcreate /dev/vdb3\nvgcreate -s 16M datastore /dev/vdb3\nlvcreate -l 50 -n database datastore" },
+      { label: "3. Extend LV + FS online (ext4 & XFS)", cmd: "# Resize TO 300M (no +) vs BY +300M (with +):\nlvextend -r -L 300M /dev/myvol/vo\nlvs && df -Th" },
+      { label: "4. Shrink LV (ext4 ONLY — never XFS)", cmd: "umount /data\nlvreduce -r -L 400M /dev/myvg/mylv\nmount -a && df -Th" }
+    ],
+    rescue: "Blank out? Run: lvcreate --help | grep -E 'extents|size'  or  vgcreate --help"
+  },
+  {
+    id: "rhythm-filesystems",
+    domain: "filesystems",
+    title: "Format/fstab + Autofs Wildcard + SGID (3 Beats)",
+    badge: "50% → 100% PRIORITY",
+    badgeType: "high",
+    steps: [
+      { label: "1. Format LV & verify fstab BEFORE reboot", cmd: "# Need vfat? dnf install -y dosfstools\nmkfs.vfat /dev/datastore/database\nmkdir -p /mnt/database\n# /etc/fstab: /dev/datastore/database /mnt/database vfat defaults 0 0\nsystemctl daemon-reload && mount -a && findmnt --verify" },
+      { label: "2. Autofs indirect wildcard map", cmd: "dnf install -y autofs nfs-utils\nshowmount -e servera.lab.example.com\n# /etc/auto.master.d/home.autofs:\n/localhome  /etc/auto.localhome\n# /etc/auto.localhome:\n*  -rw,sync  servera.lab.example.com:/user-homes/&\nsystemctl enable --now autofs && systemctl restart autofs" },
+      { label: "3. Collaborative SGID dir & ACLs", cmd: "mkdir -p /common/shared && chgrp admin /common/shared\nchmod 2770 /common/shared   # verify drwxrws---\nsetfacl -m u:natasha:rw- /var/tmp/fstab" }
+    ],
+    rescue: "Blank out? Run: findmnt --verify  to catch any fstab mistake before reboot!"
+  },
+  {
+    id: "rhythm-running",
+    domain: "running",
+    title: "Root Password Reset + Tuned + Journald",
+    badge: "50% → 100% PRIORITY",
+    badgeType: "high",
+    steps: [
+      { label: "1. GRUB rd.break (node2)", cmd: "# At GRUB: press 'e', add 'rd.break' to linux line, Ctrl+x\nmount -o remount,rw /sysroot\nchroot /sysroot\npasswd root\ntouch /.autorelabel\nexit\nexit" },
+      { label: "2. Recommended tuned profile", cmd: "dnf install -y tuned && systemctl enable --now tuned\ntuned-adm profile $(tuned-adm recommend)\ntuned-adm active" },
+      { label: "3. Persistent journald logs", cmd: "mkdir -p /var/log/journal\nchown root:systemd-journal /var/log/journal\nchmod 2755 /var/log/journal\nsystemctl restart systemd-journald" }
+    ],
+    rescue: "ALWAYS reboot BOTH node1 & node2 with 15 min left and verify every task!"
+  },
+  {
+    id: "rhythm-traps",
+    domain: "tools",
+    title: "Top 7 Exam-Failing Traps to Avoid",
+    badge: "SCORE SAVERS",
+    badgeType: "medium",
+    steps: [
+      { label: "Trap 1: su - instead of ssh for Podman", cmd: "Always use: ssh <user>@localhost  (su breaks systemctl --user)" },
+      { label: "Trap 2: Forgetting loginctl enable-linger", cmd: "Container dies on reboot unless Linger=yes!" },
+      { label: "Trap 3: Wrong case in find -size", cmd: "Lowercase k (+30k), UPPERCASE M (-10M) and G!" },
+      { label: "Trap 4: Missing '/' in find -perm", cmd: "Use -perm /2000 (SGID) or -perm /4000 (SUID) — NEVER -perm 2000!" },
+      { label: "Trap 5: parted MB vs MiB on swap", cmd: "Use fdisk +512M (512 MiB), NOT parted 500MB (476 MiB)!" },
+      { label: "Trap 6: Wrong fs type or PV in /etc/fstab", cmd: "Mount /dev/vg/lv (NOT /dev/vdb3) with exact type (vfat/ext4/xfs)!" },
+      { label: "Trap 7: Missing .autofs or mismatched map filename", cmd: "/etc/auto.master.d/*.autofs must match the exact map file path!" }
+    ],
+    rescue: "Missing command on exam? Run: dnf provides \"*/<command>\""
+  }
+];
+
+  </script>
+  <script>
+(function () {
+  "use strict";
+
+  const STORAGE_KEY = "rhcsa_93_trainer_v1";
+
+  // ---------------------------------------------------------------------------
+  // State & Persistence
+  // ---------------------------------------------------------------------------
+  const defaultProgress = () => ({
+    answered: 0,
+    correct: 0,
+    streak: 0,
+    bestStreak: 0,
+    masteredIds: {},     // { qid: true }
+    missedIds: {},       // { qid: true }
+    typeStats: {
+      mcq: { answered: 0, correct: 0 },
+      dnd: { answered: 0, correct: 0 },
+      fib: { answered: 0, correct: 0 }
+    },
+    prefs: {
+      weakFocus: true,
+      weakScope: "critical50", // critical50 | under85 | missed
+      qtype: "all",            // all | mcq | dnd | fib
+      length: 10,
+      timerEnabled: false
+    }
+  });
+
+  function loadProgress() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return defaultProgress();
+      const parsed = JSON.parse(raw);
+      const base = defaultProgress();
+      return {
+        ...base,
+        ...parsed,
+        typeStats: { ...base.typeStats, ...(parsed.typeStats || {}) },
+        prefs: { ...base.prefs, ...(parsed.prefs || {}) }
+      };
+    } catch (_) {
+      return defaultProgress();
+    }
+  }
+
+  function saveProgress() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state.progress));
+    } catch (_) {}
+  }
+
+  const state = {
+    tab: "home",
+    progress: loadProgress(),
+    session: null,       // { questions, idx, results, timerId, secondsLeft }
+    currentUI: null,     // per-question interactive state
+    lastFocusedInput: null
+  };
+
+  const domainMap = {};
+  window.RHCSA_DOMAINS.forEach((d) => { domainMap[d.id] = d; });
+
+  // ---------------------------------------------------------------------------
+  // Helpers
+  // ---------------------------------------------------------------------------
+  function $(id) { return document.getElementById(id); }
+
+  function shuffle(arr) {
+    const a = arr.slice();
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  }
+
+  function escapeHtml(str) {
+    return String(str)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function typeCategory(qType) {
+    if (qType === "mcq") return "mcq";
+    if (qType === "fib") return "fib";
+    return "dnd";
+  }
+
+  function typeLabel(qType) {
+    if (qType === "mcq") return "Multiple Choice";
+    if (qType === "dnd-order") return "Drag & Drop • Order Steps";
+    if (qType === "dnd-match") return "Drag & Drop • Match Pairs";
+    if (qType === "fib") return "Fill in the Blank";
+    return qType;
+  }
+
+  function normalizeAnswer(str) {
+    return String(str || "").trim().replace(/\s+/g, " ");
+  }
+
+  function getMatchingQuestions(overrideDomainId) {
+    const prefs = state.progress.prefs;
+    let pool = window.RHCSA_QUESTIONS.slice();
+
+    if (overrideDomainId) {
+      pool = pool.filter((q) => q.domain === overrideDomainId);
+    } else if (prefs.weakFocus) {
+      if (prefs.weakScope === "critical50") {
+        pool = pool.filter((q) => domainMap[q.domain].baselineScore <= 50);
+      } else if (prefs.weakScope === "under85") {
+        pool = pool.filter((q) => domainMap[q.domain].baselineScore < 85);
+      } else if (prefs.weakScope === "missed") {
+        pool = pool.filter((q) => !!state.progress.missedIds[q.id]);
+      }
+    }
+
+    if (prefs.qtype !== "all") {
+      pool = pool.filter((q) => typeCategory(q.type) === prefs.qtype);
+    }
+
+    return pool;
+  }
+
+  function computeProjectedScore() {
+    // Baseline: 195/300 across 10 domains (approx 30 pts each on average)
+    // As weak domains gain mastery in the app, project readiness cleanly up to 300!
+    let totalPct = 0;
+    window.RHCSA_DOMAINS.forEach((d) => {
+      const qs = window.RHCSA_QUESTIONS.filter((q) => q.domain === d.id);
+      const mastered = qs.filter((q) => state.progress.masteredIds[q.id]).length;
+      const appPct = qs.length ? (mastered / qs.length) * 100 : 0;
+      const effectivePct = Math.max(d.baselineScore, Math.round(d.baselineScore + (100 - d.baselineScore) * (appPct / 100)));
+      totalPct += effectivePct;
+    });
+    // Weighted average scaled to 300 (user baseline sums to 576/1000 -> ~195 on Red Hat's weighted scale)
+    // Keep exact 195 when 0 mastered, scaling smoothly toward 295+ as all weak domains are mastered
+    const baselineSum = window.RHCSA_DOMAINS.reduce((acc, d) => acc + d.baselineScore, 0); // 576
+    const gained = totalPct - baselineSum; // max 424
+    const projected = Math.min(300, Math.round(195 + (gained / 424) * 105));
+    return projected;
+  }
+
+  // ---------------------------------------------------------------------------
+  // Navigation & Android Back Bridge
+  // ---------------------------------------------------------------------------
+  function switchTab(tabName) {
+    state.tab = tabName;
+    document.querySelectorAll(".screen").forEach((s) => s.classList.remove("active"));
+    $("screen-" + tabName).classList.add("active");
+    document.querySelectorAll(".nav-item").forEach((b) => {
+      b.classList.toggle("active", b.dataset.tab === tabName);
+    });
+
+    if (tabName === "home") renderHome();
+    if (tabName === "practice") renderPracticeTabState();
+    if (tabName === "rhythms") renderRhythms();
+    if (tabName === "stats") renderStats();
+
+    window.scrollTo({ top: 0, behavior: "instant" });
+  }
+
+  window.handleAndroidBack = function () {
+    if (state.tab === "practice" && state.session) {
+      stopTimer();
+      state.session = null;
+      switchTab("home");
+      return "handled";
+    }
+    if (state.tab !== "home") {
+      switchTab("home");
+      return "handled";
+    }
+    return "exit";
+  };
+
+  // ---------------------------------------------------------------------------
+  // Home Screen Rendering
+  // ---------------------------------------------------------------------------
+  function renderHeader() {
+    $("header-streak").textContent = "🔥 " + state.progress.streak + " streak";
+  }
+
+  function renderHome() {
+    renderHeader();
+    const prefs = state.progress.prefs;
+    const totalQs = window.RHCSA_QUESTIONS.length;
+    const masteredCount = Object.keys(state.progress.masteredIds).length;
+    const projected = computeProjectedScore();
+
+    $("hero-projected").innerHTML = `${projected} <span>/ 300 (Pass: 210)</span>`;
+    const gap = 210 - projected;
+    const badge = $("hero-gap-badge");
+    if (gap > 0) {
+      badge.textContent = `+${gap} to pass`;
+      badge.style.background = "var(--accent-soft)";
+      badge.style.color = "#ff6b6b";
+      badge.style.borderColor = "rgba(238,0,0,0.35)";
+    } else {
+      badge.textContent = `PASS ZONE (+${projected - 210})`;
+      badge.style.background = "var(--green-soft)";
+      badge.style.color = "#4ade80";
+      badge.style.borderColor = "rgba(34,197,94,0.45)";
+    }
+
+    $("hero-progress-bar").style.width = Math.min(100, Math.round((projected / 300) * 100)) + "%";
+    $("hero-mastered-count").textContent = `${masteredCount} / ${totalQs} questions mastered`;
+    const acc = state.progress.answered
+      ? Math.round((state.progress.correct / state.progress.answered) * 100) + "%"
+      : "—";
+    $("hero-accuracy").textContent = `Accuracy: ${acc}`;
+
+    // Weak focus toggle state
+    $("toggle-weak-focus").checked = !!prefs.weakFocus;
+    $("weak-scope-wrap").classList.toggle("hidden", !prefs.weakFocus);
+    $("weak-toggle-desc").textContent = prefs.weakFocus
+      ? "ON — targeting your weakest areas first. Toggle OFF anytime to practice all 10 domains."
+      : "OFF — practicing across ALL 10 RHCSA 9.3 exam domains evenly.";
+
+    document.querySelectorAll("#weak-scope-chips .chip").forEach((c) => {
+      c.classList.toggle("active", c.dataset.scope === prefs.weakScope);
+    });
+    document.querySelectorAll("#type-filter-chips .chip").forEach((c) => {
+      c.classList.toggle("active", c.dataset.qtype === prefs.qtype);
+    });
+    document.querySelectorAll("#length-chips .chip[data-len]").forEach((c) => {
+      c.classList.toggle("active", Number(c.dataset.len) === Number(prefs.length));
+    });
+    const timerChip = $("chip-timer-toggle");
+    timerChip.classList.toggle("active", !!prefs.timerEnabled);
+    timerChip.textContent = prefs.timerEnabled ? "⏱ Timer: ON" : "⏱ Timer: Off";
+
+    // Start button label
+    const matching = getMatchingQuestions(null);
+    const startBtn = $("btn-start-session");
+    if (matching.length === 0) {
+      startBtn.disabled = true;
+      startBtn.textContent = prefs.weakFocus && prefs.weakScope === "missed"
+        ? "No Missed Questions Yet — Switch Scope!"
+        : "No Matching Questions — Adjust Filters";
+    } else {
+      startBtn.disabled = false;
+      const count = Math.min(prefs.length, matching.length);
+      startBtn.textContent = `▶ Start Practice (${count} of ${matching.length} matching)`;
+    }
+
+    // Domain cards
+    const listEl = $("home-domain-list");
+    listEl.innerHTML = "";
+    window.RHCSA_DOMAINS.forEach((d) => {
+      const qs = window.RHCSA_QUESTIONS.filter((q) => q.domain === d.id);
+      const mastered = qs.filter((q) => state.progress.masteredIds[q.id]).length;
+      const pct = qs.length ? Math.round((mastered / qs.length) * 100) : 0;
+      const pillClass =
+        d.baselineScore === 0 ? "pill-critical" :
+        d.baselineScore <= 50 ? "pill-high" :
+        d.baselineScore < 100 ? "pill-medium" : "pill-mastered";
+
+      const isWeak = prefs.weakFocus && (
+        (prefs.weakScope === "critical50" && d.baselineScore <= 50) ||
+        (prefs.weakScope === "under85" && d.baselineScore < 85)
+      );
+
+      const card = document.createElement("div");
+      card.className = "domain-card" + (isWeak ? " weak-highlight" : "");
+      card.innerHTML = `
+        <div class="domain-icon">${d.icon}</div>
+        <div class="domain-body">
+          <div class="domain-head">
+            <div class="domain-name">${escapeHtml(d.name)}</div>
+            <span class="score-pill ${pillClass}">Last: ${d.baselineScore}%</span>
+          </div>
+          <div class="domain-sub">${mastered}/${qs.length} mastered • ${escapeHtml(d.summary)}</div>
+          <div class="mini-bar"><div class="mini-bar-fill" style="width:${pct}%"></div></div>
+        </div>
+      `;
+      card.addEventListener("click", () => startSession({ domainId: d.id }));
+      listEl.appendChild(card);
+    });
+  }
+
+  // ---------------------------------------------------------------------------
+  // Quiz Session Lifecycle
+  // ---------------------------------------------------------------------------
+  function startSession(opts) {
+    opts = opts || {};
+    stopTimer();
+
+    let pool;
+    if (opts.customPool) {
+      pool = opts.customPool.slice();
+    } else {
+      pool = getMatchingQuestions(opts.domainId || null);
+      if (opts.domainId && pool.length === 0) {
+        // Fallback: ignore qtype filter if user tapped a domain card with a filter that has 0 items
+        pool = window.RHCSA_QUESTIONS.filter((q) => q.domain === opts.domainId);
+      }
+    }
+
+    if (!pool.length) return;
+
+    // Smart ordering: prioritize missed -> unmastered -> mastered
+    const missed = shuffle(pool.filter((q) => state.progress.missedIds[q.id]));
+    const fresh = shuffle(pool.filter((q) => !state.progress.missedIds[q.id] && !state.progress.masteredIds[q.id]));
+    const mastered = shuffle(pool.filter((q) => !state.progress.missedIds[q.id] && state.progress.masteredIds[q.id]));
+    const ordered = [...missed, ...fresh, ...mastered];
+
+    const limit = opts.domainId ? Math.min(ordered.length, Math.max(state.progress.prefs.length, 10))
+      : opts.customPool ? ordered.length
+      : Math.min(ordered.length, state.progress.prefs.length);
+
+    const questions = ordered.slice(0, limit);
+    state.session = {
+      questions,
+      idx: 0,
+      results: [],
+      finished: false,
+      timerId: null,
+      secondsLeft: state.progress.prefs.timerEnabled ? questions.length * 60 : null
+    };
+
+    switchTab("practice");
+    if (state.session.secondsLeft !== null) startTimer();
+    renderCurrentQuestion();
+  }
+
+  function startTimer() {
+    const el = $("quiz-timer");
+    el.classList.remove("hidden");
+    const update = () => {
+      if (!state.session || state.session.secondsLeft === null) return;
+      const m = Math.floor(state.session.secondsLeft / 60);
+      const s = state.session.secondsLeft % 60;
+      el.textContent = `⏱ ${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+      el.style.color = state.session.secondsLeft <= 60 ? "#f87171" : "var(--amber)";
+    };
+    update();
+    state.session.timerId = setInterval(() => {
+      if (!state.session) { stopTimer(); return; }
+      state.session.secondsLeft = Math.max(0, state.session.secondsLeft - 1);
+      update();
+      if (state.session.secondsLeft === 0) {
+        stopTimer();
+        finishSession();
+      }
+    }, 1000);
+  }
+
+  function stopTimer() {
+    if (state.session && state.session.timerId) {
+      clearInterval(state.session.timerId);
+      state.session.timerId = null;
+    }
+    const el = $("quiz-timer");
+    if (el) el.classList.add("hidden");
+  }
+
+  function renderPracticeTabState() {
+    const hasSession = Boolean(state.session);
+    const isFinished = Boolean(state.session && state.session.finished);
+    $("quiz-empty-state").classList.toggle("hidden", hasSession);
+    $("quiz-active-wrap").classList.toggle("hidden", !hasSession || isFinished);
+    $("quiz-summary-wrap").classList.toggle("hidden", !hasSession || !isFinished);
+  }
+
+  function renderCurrentQuestion() {
+    renderPracticeTabState();
+    const sess = state.session;
+    if (!sess || sess.finished) return;
+
+    const q = sess.questions[sess.idx];
+    const dom = domainMap[q.domain];
+
+    $("quiz-counter").textContent = `${sess.idx + 1} / ${sess.questions.length}`;
+    $("quiz-progress-bar").style.width = `${Math.round(((sess.idx + 1) / sess.questions.length) * 100)}%`;
+
+    $("q-domain-badge").textContent = `${dom.icon} ${dom.shortName}`;
+    const tb = $("q-type-badge");
+    tb.textContent = typeLabel(q.type);
+    tb.className = "q-badge type-" + typeCategory(q.type);
+    $("q-baseline-badge").textContent = `Last Exam: ${dom.baselineScore}%`;
+
+    $("q-prompt").textContent = q.prompt;
+    $("q-hint-box").classList.add("hidden");
+    $("q-hint-box").textContent = "💡 " + (q.hint || "Check man pages or --help on RHEL 9!");
+    $("q-feedback-box").classList.add("hidden");
+    $("q-actions-pre").classList.remove("hidden");
+    $("q-actions-post").classList.add("hidden");
+    $("btn-check-answer").disabled = false;
+
+    const area = $("q-interactive-area");
+    area.innerHTML = "";
+    state.lastFocusedInput = null;
+
+    if (q.type === "mcq") renderMCQ(q, area);
+    else if (q.type === "dnd-order") renderDndOrder(q, area);
+    else if (q.type === "dnd-match") renderDndMatch(q, area);
+    else if (q.type === "fib") renderFIB(q, area);
+
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  // ---------------------------------------------------------------------------
+  // Question Type 1: Multiple Choice (MCQ)
+  // ---------------------------------------------------------------------------
+  function renderMCQ(q, container) {
+    const indexed = q.options.map((text, origIdx) => ({ text, origIdx }));
+    const shuffled = shuffle(indexed);
+    state.currentUI = { type: "mcq", options: shuffled, selectedIdx: null, checked: false };
+
+    const list = document.createElement("div");
+    list.className = "mcq-list";
+    const letters = ["A", "B", "C", "D", "E"];
+
+    shuffled.forEach((opt, i) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "mcq-opt";
+      btn.dataset.idx = String(i);
+      btn.innerHTML = `<span class="mcq-letter">${letters[i]}</span><span>${escapeHtml(opt.text)}</span>`;
+      btn.addEventListener("click", () => {
+        if (state.currentUI.checked) return;
+        state.currentUI.selectedIdx = i;
+        list.querySelectorAll(".mcq-opt").forEach((b, j) => {
+          b.classList.toggle("selected", j === i);
+        });
+      });
+      list.appendChild(btn);
+    });
+
+    container.appendChild(list);
+  }
+
+  // ---------------------------------------------------------------------------
+  // Question Type 2A: Drag & Drop — Step Ordering (Pointer Events + Arrows)
+  // ---------------------------------------------------------------------------
+  function renderDndOrder(q, container) {
+    // Shuffle until not accidentally already in exact order (for >=2 items)
+    let order = q.items.map((text, origIdx) => ({ text, origIdx }));
+    if (order.length > 1) {
+      for (let tries = 0; tries < 6; tries++) {
+        order = shuffle(order);
+        if (order.some((it, idx) => it.origIdx !== idx)) break;
+      }
+    }
+
+    state.currentUI = { type: "dnd-order", items: order, checked: false };
+
+    const info = document.createElement("div");
+    info.className = "dnd-instructions";
+    info.textContent = "↕ Drag the ⋮⋮ handle to reorder steps (or use ↑ / ↓ arrows):";
+    container.appendChild(info);
+
+    const list = document.createElement("div");
+    list.className = "order-list";
+    list.id = "active-order-list";
+    container.appendChild(list);
+
+    function drawList() {
+      list.innerHTML = "";
+      state.currentUI.items.forEach((item, idx) => {
+        const row = document.createElement("div");
+        row.className = "order-item";
+        row.dataset.pos = String(idx);
+        row.innerHTML = `
+          <div class="drag-handle" title="Drag to reorder">⋮⋮</div>
+          <div class="order-num">${idx + 1}</div>
+          <div class="order-text">${escapeHtml(item.text)}</div>
+          <div class="order-arrows">
+            <button type="button" class="arrow-btn" data-dir="-1" ${idx === 0 ? "disabled" : ""} aria-label="Move up">↑</button>
+            <button type="button" class="arrow-btn" data-dir="1" ${idx === state.currentUI.items.length - 1 ? "disabled" : ""} aria-label="Move down">↓</button>
+          </div>
+        `;
+
+        // Arrow buttons
+        row.querySelectorAll(".arrow-btn").forEach((ab) => {
+          ab.addEventListener("click", (e) => {
+            e.stopPropagation();
+            if (state.currentUI.checked) return;
+            const dir = Number(ab.dataset.dir);
+            const target = idx + dir;
+            if (target < 0 || target >= state.currentUI.items.length) return;
+            const arr = state.currentUI.items;
+            [arr[idx], arr[target]] = [arr[target], arr[idx]];
+            drawList();
+          });
+        });
+
+        // Pointer Events drag-and-drop on handle
+        const handle = row.querySelector(".drag-handle");
+        handle.addEventListener("pointerdown", (e) => {
+          if (state.currentUI.checked) return;
+          e.preventDefault();
+          startOrderDrag(e, idx, row, list, drawList);
+        });
+
+        list.appendChild(row);
+      });
+    }
+
+    drawList();
+  }
+
+  function startOrderDrag(downEvent, fromIdx, sourceRow, listEl, redraw) {
+    const rect = sourceRow.getBoundingClientRect();
+    const offsetY = downEvent.clientY - rect.top;
+    const offsetX = downEvent.clientX - rect.left;
+
+    const ghost = sourceRow.cloneNode(true);
+    ghost.classList.add("drag-ghost");
+    ghost.style.width = rect.width + "px";
+    ghost.style.left = rect.left + "px";
+    ghost.style.top = rect.top + "px";
+    document.body.appendChild(ghost);
+
+    sourceRow.classList.add("dragging-source");
+    let hoverIdx = fromIdx;
+
+    function onMove(ev) {
+      ev.preventDefault();
+      ghost.style.top = (ev.clientY - offsetY) + "px";
+      ghost.style.left = (ev.clientX - offsetX) + "px";
+
+      const rows = Array.from(listEl.querySelectorAll(".order-item"));
+      rows.forEach((r) => r.classList.remove("drop-target"));
+
+      let bestIdx = fromIdx;
+      for (let i = 0; i < rows.length; i++) {
+        const rRect = rows[i].getBoundingClientRect();
+        if (ev.clientY >= rRect.top - 6 && ev.clientY <= rRect.bottom + 6) {
+          bestIdx = i;
+          break;
+        }
+        if (ev.clientY < rRect.top) {
+          bestIdx = i;
+          break;
+        }
+        bestIdx = rows.length - 1;
+      }
+      hoverIdx = bestIdx;
+      if (hoverIdx !== fromIdx && rows[hoverIdx]) {
+        rows[hoverIdx].classList.add("drop-target");
+      }
+    }
+
+    function onUp() {
+      window.removeEventListener("pointermove", onMove);
+      window.removeEventListener("pointerup", onUp);
+      window.removeEventListener("pointercancel", onUp);
+      ghost.remove();
+      sourceRow.classList.remove("dragging-source");
+
+      if (hoverIdx !== fromIdx) {
+        const arr = state.currentUI.items;
+        const [moved] = arr.splice(fromIdx, 1);
+        arr.splice(hoverIdx, 0, moved);
+        redraw();
+      } else {
+        listEl.querySelectorAll(".order-item").forEach((r) => r.classList.remove("drop-target"));
+      }
+    }
+
+    window.addEventListener("pointermove", onMove, { passive: false });
+    window.addEventListener("pointerup", onUp);
+    window.addEventListener("pointercancel", onUp);
+  }
+
+  // ---------------------------------------------------------------------------
+  // Question Type 2B: Drag & Drop — Pair Matching (Pointer Drag + Tap Fallback)
+  // ---------------------------------------------------------------------------
+  function renderDndMatch(q, container) {
+    const chips = shuffle(q.pairs.map((p, idx) => ({ id: idx, label: p.left })));
+    const slots = shuffle(q.pairs.map((p, idx) => ({ targetId: idx, desc: p.right, placedChipId: null })));
+
+    state.currentUI = {
+      type: "dnd-match",
+      chips,
+      slots,
+      selectedChipId: null,
+      checked: false
+    };
+
+    const info = document.createElement("div");
+    info.className = "dnd-instructions";
+    info.textContent = "⇄ Drag each command chip onto its matching box (or tap a chip, then tap a box):";
+    container.appendChild(info);
+
+    const bank = document.createElement("div");
+    bank.className = "match-bank";
+    bank.id = "match-bank";
+    container.appendChild(bank);
+
+    const slotsWrap = document.createElement("div");
+    slotsWrap.className = "match-slots";
+    slotsWrap.id = "match-slots";
+    container.appendChild(slotsWrap);
+
+    function drawMatch() {
+      const ui = state.currentUI;
+      const placedSet = new Set(ui.slots.map((s) => s.placedChipId).filter((v) => v !== null));
+
+      bank.innerHTML = "";
+      const unplaced = ui.chips.filter((c) => !placedSet.has(c.id));
+      if (unplaced.length === 0) {
+        bank.innerHTML = `<span class="match-placeholder">All chips placed! Tap any placed chip to return it here.</span>`;
+      } else {
+        unplaced.forEach((chip) => {
+          const el = document.createElement("div");
+          el.className = "match-chip" + (ui.selectedChipId === chip.id ? " selected-chip" : "");
+          el.textContent = chip.label;
+          el.dataset.chipId = String(chip.id);
+
+          attachChipDragOrTap(el, chip.id, drawMatch, slotsWrap);
+          bank.appendChild(el);
+        });
+      }
+
+      slotsWrap.innerHTML = "";
+      ui.slots.forEach((slot, sIdx) => {
+        const row = document.createElement("div");
+        row.className = "match-row";
+        row.dataset.slotIdx = String(sIdx);
+
+        const desc = document.createElement("div");
+        desc.className = "match-desc";
+        desc.textContent = slot.desc;
+
+        const dz = document.createElement("div");
+        dz.className = "match-dropzone";
+
+        if (slot.placedChipId !== null) {
+          const chipObj = ui.chips.find((c) => c.id === slot.placedChipId);
+          dz.innerHTML = `<span class="match-chip in-slot" style="margin:0;cursor:pointer;">${escapeHtml(chipObj.label)}</span><span style="font-size:12px;color:var(--text-muted);">✕</span>`;
+        } else {
+          dz.innerHTML = `<span class="match-placeholder">Drop command here or tap to place...</span>`;
+        }
+
+        dz.addEventListener("click", () => {
+          if (ui.checked) return;
+          if (ui.selectedChipId !== null) {
+            // Place selected chip here (removing from any prior slot)
+            ui.slots.forEach((s) => { if (s.placedChipId === ui.selectedChipId) s.placedChipId = null; });
+            slot.placedChipId = ui.selectedChipId;
+            ui.selectedChipId = null;
+            drawMatch();
+          } else if (slot.placedChipId !== null) {
+            // Return chip to bank
+            slot.placedChipId = null;
+            drawMatch();
+          }
+        });
+
+        row.appendChild(desc);
+        row.appendChild(dz);
+        slotsWrap.appendChild(row);
+      });
+    }
+
+    drawMatch();
+  }
+
+  function attachChipDragOrTap(chipEl, chipId, redraw, slotsWrap) {
+    chipEl.addEventListener("pointerdown", (downEv) => {
+      const ui = state.currentUI;
+      if (ui.checked) return;
+      downEv.preventDefault();
+
+      const startX = downEv.clientX;
+      const startY = downEv.clientY;
+      let dragging = false;
+      let ghost = null;
+      let hoveredSlotIdx = null;
+
+      function onMove(ev) {
+        const dx = ev.clientX - startX;
+        const dy = ev.clientY - startY;
+        if (!dragging && Math.hypot(dx, dy) > 8) {
+          dragging = true;
+          const r = chipEl.getBoundingClientRect();
+          ghost = chipEl.cloneNode(true);
+          ghost.classList.add("drag-ghost");
+          ghost.style.left = r.left + "px";
+          ghost.style.top = r.top + "px";
+          document.body.appendChild(ghost);
+          chipEl.style.opacity = "0.35";
+        }
+        if (!dragging || !ghost) return;
+        ev.preventDefault();
+        ghost.style.left = (ev.clientX - ghost.offsetWidth / 2) + "px";
+        ghost.style.top = (ev.clientY - ghost.offsetHeight / 2) + "px";
+
+        const rows = Array.from(slotsWrap.querySelectorAll(".match-row"));
+        rows.forEach((r) => r.classList.remove("drop-target"));
+        hoveredSlotIdx = null;
+        for (let i = 0; i < rows.length; i++) {
+          const rr = rows[i].getBoundingClientRect();
+          if (ev.clientX >= rr.left && ev.clientX <= rr.right && ev.clientY >= rr.top && ev.clientY <= rr.bottom) {
+            hoveredSlotIdx = i;
+            rows[i].classList.add("drop-target");
+            break;
+          }
+        }
+      }
+
+      function onUp() {
+        window.removeEventListener("pointermove", onMove);
+        window.removeEventListener("pointerup", onUp);
+        window.removeEventListener("pointercancel", onUp);
+
+        if (dragging) {
+          if (ghost) ghost.remove();
+          chipEl.style.opacity = "1";
+          slotsWrap.querySelectorAll(".match-row").forEach((r) => r.classList.remove("drop-target"));
+          if (hoveredSlotIdx !== null) {
+            ui.slots.forEach((s) => { if (s.placedChipId === chipId) s.placedChipId = null; });
+            ui.slots[hoveredSlotIdx].placedChipId = chipId;
+            ui.selectedChipId = null;
+            redraw();
+          }
+        } else {
+          // Treat as tap select/deselect
+          ui.selectedChipId = ui.selectedChipId === chipId ? null : chipId;
+          redraw();
+        }
+      }
+
+      window.addEventListener("pointermove", onMove, { passive: false });
+      window.addEventListener("pointerup", onUp);
+      window.addEventListener("pointercancel", onUp);
+    });
+  }
+
+  // ---------------------------------------------------------------------------
+  // Question Type 3: Fill in the Blank (Terminal Command Builder)
+  // ---------------------------------------------------------------------------
+  function renderFIB(q, container) {
+    state.currentUI = { type: "fib", inputs: [], checked: false };
+
+    const box = document.createElement("div");
+    box.className = "terminal-box";
+    box.innerHTML = `
+      <div class="terminal-bar">
+        <span class="term-dot" style="background:#ef4444;"></span>
+        <span class="term-dot" style="background:#f59e0b;"></span>
+        <span class="term-dot" style="background:#22c55e;"></span>
+        <span style="margin-left:6px;">rhel9.3 — bash</span>
+      </div>
+    `;
+
+    const body = document.createElement("div");
+    body.className = "terminal-body";
+
+    const parts = q.template.split("______");
+    parts.forEach((segment, idx) => {
+      body.appendChild(document.createTextNode(segment));
+      if (idx < q.blanks.length) {
+        const blank = q.blanks[idx];
+        const inp = document.createElement("input");
+        inp.type = "text";
+        inp.className = "fib-input";
+        inp.placeholder = blank.placeholder || "type...";
+        inp.autocomplete = "off";
+        inp.autocapitalize = "off";
+        inp.spellcheck = false;
+        inp.setAttribute("autocorrect", "off");
+        inp.dataset.blankIdx = String(idx);
+        // Set comfortable width based on longest accepted answer
+        const maxLen = Math.max(8, ...blank.accept.map((a) => a.length));
+        inp.style.width = Math.min(220, Math.max(95, maxLen * 10 + 22)) + "px";
+
+        inp.addEventListener("focus", () => { state.lastFocusedInput = inp; });
+        inp.addEventListener("keydown", (e) => {
+          if (e.key === "Enter") {
+            e.preventDefault();
+            if (idx + 1 < state.currentUI.inputs.length) {
+              state.currentUI.inputs[idx + 1].focus();
+            } else if (!state.currentUI.checked) {
+              checkAnswer();
+            }
+          }
+        });
+
+        state.currentUI.inputs.push(inp);
+        body.appendChild(inp);
+      }
+    });
+
+    box.appendChild(body);
+    container.appendChild(box);
+
+    // Quick-insert Linux symbol helper bar for mobile thumbs
+    const symBar = document.createElement("div");
+    symBar.className = "symbol-bar";
+    ["-", "--", "/", ">", ":", "*", "&", "|", "\\;", "$"].forEach((sym) => {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "sym-btn";
+      b.textContent = sym;
+      b.addEventListener("click", () => {
+        if (state.currentUI.checked) return;
+        const target = state.lastFocusedInput || state.currentUI.inputs[0];
+        if (!target) return;
+        const start = target.selectionStart ?? target.value.length;
+        const end = target.selectionEnd ?? target.value.length;
+        target.value = target.value.slice(0, start) + sym + target.value.slice(end);
+        target.focus();
+        const pos = start + sym.length;
+        try { target.setSelectionRange(pos, pos); } catch (_) {}
+      });
+      symBar.appendChild(b);
+    });
+    container.appendChild(symBar);
+
+    if (state.currentUI.inputs[0]) {
+      state.lastFocusedInput = state.currentUI.inputs[0];
+    }
+  }
+
+  // ---------------------------------------------------------------------------
+  // Answer Grading
+  // ---------------------------------------------------------------------------
+  function checkAnswer() {
+    const sess = state.session;
+    const ui = state.currentUI;
+    if (!sess || !ui || ui.checked) return;
+
+    const q = sess.questions[sess.idx];
+    let isCorrect = false;
+    let revealText = "";
+
+    if (q.type === "mcq") {
+      if (ui.selectedIdx === null) {
+        $("q-hint-box").textContent = "👆 Tap an answer choice first!";
+        $("q-hint-box").classList.remove("hidden");
+        return;
+      }
+      const chosenOrig = ui.options[ui.selectedIdx].origIdx;
+      isCorrect = chosenOrig === q.answer;
+      const btns = document.querySelectorAll("#q-interactive-area .mcq-opt");
+      btns.forEach((b, i) => {
+        b.classList.remove("selected");
+        if (ui.options[i].origIdx === q.answer) b.classList.add("correct");
+        else if (i === ui.selectedIdx && !isCorrect) b.classList.add("wrong");
+      });
+    } else if (q.type === "dnd-order") {
+      let allRight = true;
+      const rows = document.querySelectorAll("#active-order-list .order-item");
+      ui.items.forEach((it, idx) => {
+        const ok = it.origIdx === idx;
+        if (!ok) allRight = false;
+        if (rows[idx]) rows[idx].classList.add(ok ? "correct" : "wrong");
+      });
+      isCorrect = allRight;
+      if (!isCorrect) {
+        revealText = "Correct Step Order:\n" + q.items.map((t, i) => `${i + 1}. ${t}`).join("\n");
+      }
+    } else if (q.type === "dnd-match") {
+      const anyEmpty = ui.slots.some((s) => s.placedChipId === null);
+      if (anyEmpty) {
+        $("q-hint-box").textContent = "👆 Place all chips into the matching boxes before checking!";
+        $("q-hint-box").classList.remove("hidden");
+        return;
+      }
+      let allRight = true;
+      const rows = document.querySelectorAll("#match-slots .match-row");
+      ui.slots.forEach((slot, i) => {
+        const ok = slot.placedChipId === slot.targetId;
+        if (!ok) allRight = false;
+        if (rows[i]) rows[i].classList.add(ok ? "correct" : "wrong");
+      });
+      isCorrect = allRight;
+      if (!isCorrect) {
+        revealText = "Correct Pairs:\n" + q.pairs.map((p) => `• ${p.left}  →  ${p.right}`).join("\n");
+      }
+    } else if (q.type === "fib") {
+      const vals = ui.inputs.map((inp) => normalizeAnswer(inp.value));
+      if (vals.every((v) => v === "")) {
+        $("q-hint-box").textContent = "⌨️ Type your answer in the terminal blank(s) first (or tap 💡 Hint)!";
+        $("q-hint-box").classList.remove("hidden");
+        return;
+      }
+      let allRight = true;
+      if (q.unordered && q.blanks.length === 2) {
+        // Accept both blanks matching in either order without duplicates
+        const ok0 = q.blanks[0].accept.includes(vals[0]);
+        const ok1 = q.blanks[1].accept.includes(vals[1]);
+        const distinct = vals[0] !== vals[1];
+        if (ok0 && ok1 && distinct) {
+          ui.inputs[0].classList.add("correct");
+          ui.inputs[1].classList.add("correct");
+          allRight = true;
+        } else {
+          ui.inputs[0].classList.add(ok0 ? "correct" : "wrong");
+          ui.inputs[1].classList.add(ok1 && distinct ? "correct" : "wrong");
+          allRight = false;
+        }
+      } else {
+        q.blanks.forEach((blank, i) => {
+          const ok = blank.accept.some((a) => normalizeAnswer(a) === vals[i]);
+          if (!ok) allRight = false;
+          ui.inputs[i].classList.add(ok ? "correct" : "wrong");
+        });
+      }
+      ui.inputs.forEach((inp) => { inp.disabled = true; });
+      isCorrect = allRight;
+      if (!isCorrect) {
+        let filled = q.template;
+        q.blanks.forEach((b) => { filled = filled.replace("______", b.accept[0]); });
+        revealText = "Expected Command:\n" + filled;
+      }
+    }
+
+    ui.checked = true;
+
+    // Record progress
+    const cat = typeCategory(q.type);
+    state.progress.answered += 1;
+    state.progress.typeStats[cat].answered += 1;
+    if (isCorrect) {
+      state.progress.correct += 1;
+      state.progress.typeStats[cat].correct += 1;
+      state.progress.streak += 1;
+      state.progress.bestStreak = Math.max(state.progress.bestStreak, state.progress.streak);
+      state.progress.masteredIds[q.id] = true;
+      delete state.progress.missedIds[q.id];
+    } else {
+      state.progress.streak = 0;
+      state.progress.missedIds[q.id] = true;
+    }
+    saveProgress();
+    renderHeader();
+
+    sess.results.push({ qid: q.id, domain: q.domain, type: cat, correct: isCorrect });
+
+    // Show feedback box
+    const fb = $("q-feedback-box");
+    fb.className = "feedback-box " + (isCorrect ? "ok" : "bad");
+    fb.innerHTML = `
+      <div class="feedback-title">${isCorrect ? "✅ Spot on!" : "❌ Not quite — lock this in:"}</div>
+      <div>${escapeHtml(q.explanation)}</div>
+      ${revealText ? `<div class="answer-reveal">${escapeHtml(revealText)}</div>` : ""}
+    `;
+    fb.classList.remove("hidden");
+    $("q-actions-pre").classList.add("hidden");
+    $("q-actions-post").classList.remove("hidden");
+    $("btn-next-question").textContent =
+      sess.idx + 1 >= sess.questions.length ? "Finish & View Score →" : "Next Question →";
+  }
+
+  function nextQuestion() {
+    const sess = state.session;
+    if (!sess) return;
+    if (sess.idx + 1 >= sess.questions.length) {
+      finishSession();
+    } else {
+      sess.idx += 1;
+      renderCurrentQuestion();
+    }
+  }
+
+  function finishSession() {
+    stopTimer();
+    const sess = state.session;
+    if (!sess) return;
+    sess.finished = true;
+    renderPracticeTabState();
+
+    const total = sess.results.length;
+    const right = sess.results.filter((r) => r.correct).length;
+    const pct = total ? Math.round((right / total) * 100) : 0;
+
+    $("summary-emoji").textContent = pct >= 85 ? "🏆" : pct >= 70 ? "💪" : "🎯";
+    $("summary-title").textContent = pct >= 85 ? "Crushing It!" : pct >= 70 ? "Solid Progress!" : "Great Warm-Up!";
+    $("summary-subtitle").textContent = `You scored ${right} / ${total} (${pct}%). Projected RHCSA readiness is now ${computeProjectedScore()}/300.`;
+
+    $("summary-stats").innerHTML = `
+      <div class="stat-tile"><div class="stat-val" style="color:var(--green);">${right}</div><div class="stat-lbl">Correct</div></div>
+      <div class="stat-tile"><div class="stat-val" style="color:var(--red);">${total - right}</div><div class="stat-lbl">Missed</div></div>
+      <div class="stat-tile"><div class="stat-val" style="color:var(--blue);">${pct}%</div><div class="stat-lbl">Score</div></div>
+    `;
+
+    // Domain breakdown
+    const byDom = {};
+    sess.results.forEach((r) => {
+      if (!byDom[r.domain]) byDom[r.domain] = { right: 0, total: 0 };
+      byDom[r.domain].total += 1;
+      if (r.correct) byDom[r.domain].right += 1;
+    });
+    const bd = $("summary-domain-breakdown");
+    bd.innerHTML = `<div class="section-label">Session Breakdown</div>`;
+    Object.keys(byDom).forEach((domId) => {
+      const d = domainMap[domId];
+      const s = byDom[domId];
+      const dp = Math.round((s.right / s.total) * 100);
+      bd.innerHTML += `
+        <div style="display:flex;justify-content:space-between;font-size:13.5px;padding:6px 0;border-bottom:1px solid var(--border);">
+          <span>${d.icon} ${escapeHtml(d.shortName)}</span>
+          <strong style="color:${dp >= 70 ? "var(--green)" : "var(--amber)"};">${s.right}/${s.total} (${dp}%)</strong>
+        </div>
+      `;
+    });
+
+    const missedQs = sess.results
+      .filter((r) => !r.correct)
+      .map((r) => window.RHCSA_QUESTIONS.find((q) => q.id === r.qid))
+      .filter(Boolean);
+
+    const retryBtn = $("btn-summary-retry-missed");
+    if (missedQs.length > 0) {
+      retryBtn.classList.remove("hidden");
+      retryBtn.textContent = `🔁 Retry ${missedQs.length} Missed`;
+      retryBtn.onclick = () => startSession({ customPool: missedQs });
+    } else {
+      retryBtn.classList.remove("hidden");
+      retryBtn.textContent = "▶ New Session";
+      retryBtn.onclick = () => startSession({});
+    }
+  }
+
+  // ---------------------------------------------------------------------------
+  // Rhythms Screen Rendering
+  // ---------------------------------------------------------------------------
+  function renderRhythms() {
+    const wrap = $("rhythms-list");
+    if (wrap.dataset.rendered === "1") return;
+    wrap.dataset.rendered = "1";
+
+    wrap.innerHTML = "";
+    window.RHCSA_RHYTHMS.forEach((r) => {
+      const pillClass =
+        r.badgeType === "critical" ? "pill-critical" :
+        r.badgeType === "high" ? "pill-high" : "pill-medium";
+
+      const card = document.createElement("div");
+      card.className = "rhythm-card";
+      let stepsHtml = r.steps.map((s) => `
+        <div class="rhythm-step">
+          <div class="rhythm-step-label">${escapeHtml(s.label)}</div>
+          <pre class="code-block">${escapeHtml(s.cmd)}</pre>
+        </div>
+      `).join("");
+
+      card.innerHTML = `
+        <div class="rhythm-header">
+          <div class="rhythm-title">${escapeHtml(r.title)}</div>
+          <span class="score-pill ${pillClass}">${escapeHtml(r.badge)}</span>
+        </div>
+        ${stepsHtml}
+        <div class="rescue-bar">🛟 ${escapeHtml(r.rescue)}</div>
+      `;
+      wrap.appendChild(card);
+    });
+  }
+
+  // ---------------------------------------------------------------------------
+  // Stats Screen Rendering
+  // ---------------------------------------------------------------------------
+  function renderStats() {
+    const p = state.progress;
+    const totalQs = window.RHCSA_QUESTIONS.length;
+    const mastered = Object.keys(p.masteredIds).length;
+    const missedCount = Object.keys(p.missedIds).length;
+    const acc = p.answered ? Math.round((p.correct / p.answered) * 100) + "%" : "—";
+
+    $("stat-mastered").textContent = String(mastered);
+    $("stat-accuracy").textContent = acc;
+    $("stat-missed").textContent = String(missedCount);
+
+    const typeNames = [
+      { key: "mcq", label: "Multiple Choice", color: "var(--blue)" },
+      { key: "dnd", label: "Drag & Drop (Order + Match)", color: "var(--purple)" },
+      { key: "fib", label: "Fill in the Blank (Terminal)", color: "var(--amber)" }
+    ];
+    $("stats-by-type").innerHTML = typeNames.map((t) => {
+      const st = p.typeStats[t.key] || { answered: 0, correct: 0 };
+      const pct = st.answered ? Math.round((st.correct / st.answered) * 100) : 0;
+      return `
+        <div style="margin-bottom:10px;">
+          <div style="display:flex;justify-content:space-between;font-size:13.5px;margin-bottom:4px;">
+            <span>${t.label}</span>
+            <strong>${st.answered ? `${st.correct}/${st.answered} (${pct}%)` : "Not attempted"}</strong>
+          </div>
+          <div class="mini-bar"><div class="mini-bar-fill" style="width:${pct}%;background:${t.color};"></div></div>
+        </div>
+      `;
+    }).join("");
+
+    $("stats-by-domain").innerHTML = window.RHCSA_DOMAINS.map((d) => {
+      const qs = window.RHCSA_QUESTIONS.filter((q) => q.domain === d.id);
+      const m = qs.filter((q) => p.masteredIds[q.id]).length;
+      const pct = qs.length ? Math.round((m / qs.length) * 100) : 0;
+      return `
+        <div style="margin-bottom:10px;">
+          <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px;">
+            <span>${d.icon} ${escapeHtml(d.shortName)} <span style="color:var(--text-dim);">(Last: ${d.baselineScore}%)</span></span>
+            <strong>${m}/${qs.length} (${pct}%)</strong>
+          </div>
+          <div class="mini-bar"><div class="mini-bar-fill" style="width:${pct}%;"></div></div>
+        </div>
+      `;
+    }).join("");
+
+    const drillMissedBtn = $("btn-drill-missed");
+    drillMissedBtn.disabled = missedCount === 0;
+    drillMissedBtn.textContent = missedCount > 0
+      ? `🔁 Drill Missed Queue (${missedCount} questions)`
+      : "🔁 Missed Queue Empty (Nice!)";
+  }
+
+  // ---------------------------------------------------------------------------
+  // Event Bindings
+  // ---------------------------------------------------------------------------
+  function bindEvents() {
+    document.querySelectorAll(".nav-item").forEach((btn) => {
+      btn.addEventListener("click", () => switchTab(btn.dataset.tab));
+    });
+
+    $("toggle-weak-focus").addEventListener("change", (e) => {
+      state.progress.prefs.weakFocus = e.target.checked;
+      saveProgress();
+      renderHome();
+    });
+
+    document.querySelectorAll("#weak-scope-chips .chip").forEach((c) => {
+      c.addEventListener("click", () => {
+        state.progress.prefs.weakScope = c.dataset.scope;
+        saveProgress();
+        renderHome();
+      });
+    });
+
+    document.querySelectorAll("#type-filter-chips .chip").forEach((c) => {
+      c.addEventListener("click", () => {
+        state.progress.prefs.qtype = c.dataset.qtype;
+        saveProgress();
+        renderHome();
+      });
+    });
+
+    document.querySelectorAll("#length-chips .chip[data-len]").forEach((c) => {
+      c.addEventListener("click", () => {
+        state.progress.prefs.length = Number(c.dataset.len);
+        saveProgress();
+        renderHome();
+      });
+    });
+
+    $("chip-timer-toggle").addEventListener("click", () => {
+      state.progress.prefs.timerEnabled = !state.progress.prefs.timerEnabled;
+      saveProgress();
+      renderHome();
+    });
+
+    $("btn-start-session").addEventListener("click", () => startSession({}));
+    $("btn-quick-launch").addEventListener("click", () => startSession({}));
+
+    $("btn-quiz-exit").addEventListener("click", () => {
+      stopTimer();
+      state.session = null;
+      switchTab("home");
+    });
+
+    $("btn-show-hint").addEventListener("click", () => {
+      $("q-hint-box").classList.remove("hidden");
+    });
+
+    $("btn-check-answer").addEventListener("click", checkAnswer);
+    $("btn-next-question").addEventListener("click", nextQuestion);
+
+    $("btn-summary-home").addEventListener("click", () => {
+      state.session = null;
+      switchTab("home");
+    });
+
+    $("btn-drill-missed").addEventListener("click", () => {
+      const missed = window.RHCSA_QUESTIONS.filter((q) => state.progress.missedIds[q.id]);
+      if (missed.length) startSession({ customPool: missed });
+    });
+
+    $("btn-reset-progress").addEventListener("click", () => {
+      if (confirm("Reset all saved mastery, accuracy, and streak progress?")) {
+        state.progress = defaultProgress();
+        saveProgress();
+        renderStats();
+        renderHome();
+      }
+    });
+  }
+
+  // Boot
+  bindEvents();
+  renderHome();
+})();
+
+
+// ==================== iPad Top Nav, Side-by-Side Match & Keyboard Shortcuts ====================
+(function () {
+  // Sync iPad top segmented navigation with bottom nav
+  const topTabs = document.querySelectorAll(".ipad-top-nav .top-tab");
+  const bottomTabs = document.querySelectorAll(".bottom-nav .nav-item");
+
+  function syncTopNav(tabName) {
+    topTabs.forEach((t) => t.classList.toggle("active", t.dataset.tab === tabName));
+  }
+
+  topTabs.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const target = document.querySelector('.bottom-nav .nav-item[data-tab="' + btn.dataset.tab + '"]');
+      if (target) target.click();
+      syncTopNav(btn.dataset.tab);
+    });
+  });
+
+  bottomTabs.forEach((btn) => {
+    btn.addEventListener("click", () => syncTopNav(btn.dataset.tab));
+  });
+
+  // Also observe screen visibility so programmatic tab switches (like Start Practice) keep top nav synced
+  const observer = new MutationObserver(() => {
+    const activeScreen = document.querySelector(".screen.active");
+    if (activeScreen) {
+      syncTopNav(activeScreen.id.replace("screen-", ""));
+    }
+    // Wrap match-bank + match-slots in a side-by-side .match-layout container on iPad
+    const area = document.getElementById("q-interactive-area");
+    if (area) {
+      const bank = area.querySelector("#match-bank");
+      const slots = area.querySelector("#match-slots");
+      if (bank && slots && !bank.parentElement.classList.contains("match-layout")) {
+        const wrap = document.createElement("div");
+        wrap.className = "match-layout";
+        bank.parentNode.insertBefore(wrap, bank);
+        wrap.appendChild(bank);
+        wrap.appendChild(slots);
+      }
+    }
+  });
+  observer.observe(document.body, { subtree: true, attributes: true, childList: true });
+
+  // iPad Magic Keyboard / Bluetooth Keyboard shortcuts during Practice
+  document.addEventListener("keydown", (e) => {
+    const practice = document.getElementById("screen-practice");
+    if (!practice || !practice.classList.contains("active")) return;
+    const tag = (e.target && e.target.tagName || "").toUpperCase();
+    if (tag === "INPUT" || tag === "TEXTAREA") return;
+
+    const key = e.key.toLowerCase();
+    if (["1", "2", "3", "4"].includes(key)) {
+      const opt = document.querySelectorAll("#q-interactive-area .mcq-opt")[Number(key) - 1];
+      if (opt) opt.click();
+    } else if (key === "h") {
+      const hintBtn = document.getElementById("btn-show-hint");
+      if (hintBtn && !hintBtn.closest(".hidden")) hintBtn.click();
+    } else if (key === "enter") {
+      const post = document.getElementById("q-actions-post");
+      const pre = document.getElementById("q-actions-pre");
+      if (post && !post.classList.contains("hidden")) {
+        document.getElementById("btn-next-question").click();
+      } else if (pre && !pre.classList.contains("hidden")) {
+        document.getElementById("btn-check-answer").click();
+      }
+    }
+  });
+})();
+
+  </script>
+</body>
+</html>

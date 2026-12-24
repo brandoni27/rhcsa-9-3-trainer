@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b0f14" />
+  <title>RHCSA 9.3 Trainer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <div class="brand-badge">9.3</div>
+      <div>
+        <div class="brand-title">RHCSA 9.3 Trainer</div>
+        <span class="brand-sub">EX200 Retake Coach • Offline</span>
+      </div>
+    </div>
+    <div class="streak-pill" id="header-streak">🔥 0 streak</div>
+  </header>
+
+  <main class="container">
+    <!-- ==================== HOME SCREEN ==================== -->
+    <section id="screen-home" class="screen active">
+      <!-- Readiness Hero -->
+      <div class="card card-hero">
+        <div class="hero-top">
+          <div>
+            <div style="font-size:12px;color:var(--text-muted);font-weight:700;text-transform:uppercase;letter-spacing:.05em;">Projected Exam Readiness</div>
+            <div class="score-big" id="hero-projected">195 <span>/ 300 (Pass: 210)</span></div>
+          </div>
+          <div class="hero-tag" id="hero-gap-badge">+15 to pass</div>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="hero-progress-bar" style="width: 65%;"></div>
+        </div>
+        <div class="hero-meta">
+          <span id="hero-mastered-count">0 / 111 questions mastered</span>
+          <span id="hero-accuracy">Accuracy: —</span>
+        </div>
+      </div>
+
+      <!-- Optional Weak Points Focus Toggle -->
+      <div class="card">
+        <div class="toggle-row">
+          <div>
+            <div class="toggle-title">🎯 Focus on My Weak Points</div>
+            <div class="toggle-desc" id="weak-toggle-desc">Optional — currently practicing weak domains from your 195 score report.</div>
+          </div>
+          <label class="switch" aria-label="Toggle Weak Points Focus">
+            <input type="checkbox" id="toggle-weak-focus" checked />
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <div id="weak-scope-wrap" style="margin-top:11px;">
+          <div class="chips" id="weak-scope-chips">
+            <button type="button" class="chip chip-sm active" data-scope="critical50">Weak ≤ 50% (5 domains)</button>
+            <button type="button" class="chip chip-sm" data-scope="under85">Needs Work &lt; 85% (7 domains)</button>
+            <button type="button" class="chip chip-sm" data-scope="missed">Missed Questions Only</button>
+          </div>
+        </div>
+
+        <div class="section-label">Question Types</div>
+        <div class="chips" id="type-filter-chips">
+          <button type="button" class="chip active" data-qtype="all">All Types</button>
+          <button type="button" class="chip" data-qtype="mcq">Multiple Choice</button>
+          <button type="button" class="chip" data-qtype="dnd">Drag &amp; Drop</button>
+          <button type="button" class="chip" data-qtype="fib">Fill in Blank</button>
+        </div>
+
+        <div class="section-label">Session Length &amp; Timer</div>
+        <div class="chips" id="length-chips" style="align-items:center;">
+          <button type="button" class="chip chip-sm" data-len="5">5 Quick</button>
+          <button type="button" class="chip chip-sm active" data-len="10">10 Standard</button>
+          <button type="button" class="chip chip-sm" data-len="20">20 Deep</button>
+          <button type="button" class="chip chip-sm" data-len="999">All Matching</button>
+          <button type="button" class="chip chip-sm" id="chip-timer-toggle">⏱ Timer: Off</button>
+        </div>
+
+        <div style="margin-top:14px;">
+          <button type="button" class="btn btn-primary" id="btn-start-session">
+            ▶ Start Practice (10 of 67 questions)
+          </button>
+        </div>
+      </div>
+
+      <!-- All 10 Domains List -->
+      <div style="display:flex;align-items:center;justify-content:space-between;margin:14px 2px 8px;">
+        <div class="section-label" style="margin:0;">All 10 RHCSA 9.3 Exam Domains</div>
+        <span style="font-size:12px;color:var(--text-muted);" id="domain-hint-label">Tap any domain to drill it</span>
+      </div>
+      <div class="domain-grid" id="home-domain-list"></div>
+    </section>
+
+    <!-- ==================== PRACTICE / QUIZ SCREEN ==================== -->
+    <section id="screen-practice" class="screen">
+      <div id="quiz-empty-state" class="card hidden" style="text-align:center;padding:28px 16px;">
+        <div style="font-size:32px;margin-bottom:8px;">🐧</div>
+        <div style="font-weight:800;font-size:17px;margin-bottom:6px;">No Active Practice Session</div>
+        <div style="color:var(--text-muted);font-size:13.5px;margin-bottom:16px;">Pick your focus on Home or start a quick session right now.</div>
+        <button type="button" class="btn btn-primary" id="btn-quick-launch">▶ Start 10-Question Practice</button>
+      </div>
+
+      <div id="quiz-active-wrap" class="hidden">
+        <div class="quiz-topbar">
+          <button type="button" class="btn btn-ghost" id="btn-quiz-exit">← Exit</button>
+          <div style="font-weight:800;font-size:13.5px;" id="quiz-counter">1 / 10</div>
+          <div class="timer-pill hidden" id="quiz-timer">10:00</div>
+        </div>
+
+        <div class="progress-track" style="margin-bottom:12px;">
+          <div class="progress-fill" id="quiz-progress-bar" style="width: 10%;"></div>
+        </div>
+
+        <div class="card">
+          <div class="quiz-badges">
+            <span class="q-badge" id="q-domain-badge">Containers</span>
+            <span class="q-badge" id="q-type-badge">Multiple Choice</span>
+            <span class="q-badge" id="q-baseline-badge">Baseline: 0%</span>
+          </div>
+
+          <div class="q-prompt" id="q-prompt">Question prompt loads here...</div>
+
+          <!-- Dynamic Question Area -->
+          <div id="q-interactive-area"></div>
+
+          <!-- Hint Area -->
+          <div id="q-hint-box" class="hint-box hidden"></div>
+
+          <!-- Feedback Area -->
+          <div id="q-feedback-box" class="feedback-box hidden"></div>
+
+          <!-- Action Row -->
+          <div class="btn-row" id="q-actions-pre">
+            <button type="button" class="btn btn-secondary" id="btn-show-hint" style="flex:0.65;">💡 Hint</button>
+            <button type="button" class="btn btn-primary" id="btn-check-answer" style="flex:1.35;">Check Answer</button>
+          </div>
+          <div class="btn-row hidden" id="q-actions-post">
+            <button type="button" class="btn btn-primary" id="btn-next-question">Next Question →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Session Summary -->
+      <div id="quiz-summary-wrap" class="card hidden" style="text-align:center;">
+        <div style="font-size:40px;margin-bottom:6px;" id="summary-emoji">🎉</div>
+        <div style="font-weight:800;font-size:21px;" id="summary-title">Session Complete!</div>
+        <div style="font-size:14px;color:var(--text-muted);margin:6px 0 14px;" id="summary-subtitle"></div>
+        <div class="stat-grid" id="summary-stats"></div>
+        <div id="summary-domain-breakdown" style="text-align:left;margin-bottom:14px;"></div>
+        <div class="btn-row">
+          <button type="button" class="btn btn-secondary" id="btn-summary-home">🏠 Home</button>
+          <button type="button" class="btn btn-primary" id="btn-summary-retry-missed">🔁 Retry Missed</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== RHYTHMS / CHEAT SHEET SCREEN ==================== -->
+    <section id="screen-rhythms" class="screen">
+      <div class="card" style="padding:13px 15px;">
+        <div style="font-weight:800;font-size:16px;">🧭 Calm Step-by-Step Rhythms</div>
+        <div style="font-size:13px;color:var(--text-muted);margin-top:3px;">
+          Don't panic-memorize 50 commands. Learn the short 3–5 beat rhythm for each scary topic — and remember you have <code style="color:var(--amber);">man</code> &amp; <code style="color:var(--amber);">--help</code> on the real exam!
+        </div>
+      </div>
+      <div id="rhythms-list"></div>
+    </section>
+
+    <!-- ==================== STATS SCREEN ==================== -->
+    <section id="screen-stats" class="screen">
+      <div class="stat-grid">
+        <div class="stat-tile">
+          <div class="stat-val" id="stat-mastered" style="color:var(--green);">0</div>
+          <div class="stat-lbl">Mastered / 111</div>
+        </div>
+        <div class="stat-tile">
+          <div class="stat-val" id="stat-accuracy" style="color:var(--blue);">—</div>
+          <div class="stat-lbl">Accuracy</div>
+        </div>
+        <div class="stat-tile">
+          <div class="stat-val" id="stat-missed" style="color:var(--red);">0</div>
+          <div class="stat-lbl">In Review Queue</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="section-label" style="margin-top:0;">Accuracy by Question Type</div>
+        <div id="stats-by-type"></div>
+      </div>
+
+      <div class="card">
+        <div class="section-label" style="margin-top:0;">All 10 Domains — Baseline vs App Mastery</div>
+        <div id="stats-by-domain"></div>
+      </div>
+
+      <div class="btn-row">
+        <button type="button" class="btn btn-primary" id="btn-drill-missed">🔁 Drill Missed Queue</button>
+      </div>
+      <div class="btn-row" style="margin-top:8px;">
+        <button type="button" class="btn btn-secondary" id="btn-reset-progress" style="color:#f87171;">🗑 Reset Saved Progress</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Bottom Tab Bar -->
+  <nav class="bottom-nav" aria-label="Primary Navigation">
+    <button type="button" class="nav-item active" data-tab="home">
+      <span class="nav-ico">🏠</span>
+      <span>Home</span>
+    </button>
+    <button type="button" class="nav-item" data-tab="practice">
+      <span class="nav-ico">⚡</span>
+      <span>Practice</span>
+    </button>
+    <button type="button" class="nav-item" data-tab="rhythms">
+      <span class="nav-ico">🧭</span>
+      <span>Rhythms</span>
+    </button>
+    <button type="button" class="nav-item" data-tab="stats">
+      <span class="nav-ico">📊</span>
+      <span>Stats</span>
+    </button>
+  </nav>
+
+  <script src="questions.js"></script>
+  <script src="rhythms.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

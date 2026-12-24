@@ -1,0 +1,9 @@
+build/
+*.keystore
+*.jks
+*.idsig
+/RHCSA-9.3-Trainer.apk
+/RHCSA-9.3-Trainer-iPad.html
+/RHCSA-9.3-Trainer-iPad-PWA.zip
+__pycache__/
+.DS_Store

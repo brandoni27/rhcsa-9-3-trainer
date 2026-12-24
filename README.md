@@ -9,14 +9,15 @@ An offline, interactive **RHCSA 9.3 (EX200)** retake coach built for both **Andr
 2. Tap the **Share** button (square with up arrow) → **Add to Home Screen**.
 3. Launch **RHCSA 9.3** from your Home Screen — it caches everything via Service Worker and runs **100% offline** in full-screen mode!
 
-*(Alternatively, download the single-file offline version [`RHCSA-9.3-Trainer-iPad.html`](https://github.com/brandoni27/rhcsa-9-3-trainer/releases/latest) to your iPad **Files** app.)*
+*(Alternatively, download the single-file offline version: [**RHCSA-9.3-Trainer-iPad.html**](https://github.com/brandoni27/rhcsa-9-3-trainer/raw/main/downloads/RHCSA-9.3-Trainer-iPad.html) to your iPad **Files** app.)*
 
 ---
 
 ## 🤖 Install on Android (Signed APK)
 
-1. Download **`RHCSA-9.3-Trainer.apk`** from the [**Latest Release**](https://github.com/brandoni27/rhcsa-9-3-trainer/releases/latest) (or [`downloads/RHCSA-9.3-Trainer.apk`](downloads/RHCSA-9.3-Trainer.apk)).
-2. Tap the `.apk` file in your Android **Downloads / Files** app.
+1. Tap to download **`RHCSA-9.3-Trainer.apk`**:
+   **https://github.com/brandoni27/rhcsa-9-3-trainer/raw/main/downloads/RHCSA-9.3-Trainer.apk**
+2. Open the downloaded `.apk` file in your Android **Downloads / Files** app.
 3. Allow **"Install unknown apps"** if prompted, then tap **Install**.
 
 - Android 7.0+ (API 24–34), 100% offline, zero permissions required.
